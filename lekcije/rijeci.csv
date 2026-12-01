@@ -1,0 +1,49 @@
+rijec,citanje,znacenje,razina,ocjena,prvi_put,zadnji_put,interval_dana,biljeska
+料理,りょうり,kuhati,N5,Klimavo,2026-11-02,2026-11-02,3,☆
+好き,すき,drag,N5,Klimavo,2026-11-02,2026-11-02,3,☆; + が (〜が好き)
+飲み物,のみもの,piće,N5,Klimavo,2026-11-02,2026-11-02,3,☆
+習う,ならう,učiti,N5,Klimavo,2026-11-02,2026-11-30,3,☆; miješa s 寝る
+引っ越す,ひっこす,preseliti se,N4,Klimavo,2026-11-02,2026-11-30,3,☆; miješa s 引く
+もう,もう,već,N5,Klimavo,2026-11-02,2026-11-02,3,☆
+寝る,ねる,"leći, spavati",N5,Klimavo,2026-11-02,2026-11-02,3,☆
+図書館,としょかん,knjižnica,N5,Klimavo,2026-11-02,2026-11-02,3,☆
+冬,ふゆ,zima,N5,Novo,2026-11-30,2026-11-30,3,
+寒い,さむい,hladan,N5,Novo,2026-11-30,2026-11-30,3,
+暖かい,あたたかい,topao,N5,Novo,2026-11-30,2026-11-30,3,
+雪,ゆき,snijeg,N5,Novo,2026-11-30,2026-11-30,3,
+降る,ふる,padati,N5,Novo,2026-11-30,2026-11-30,3,雪が降る
+コート,コート,"kaput, teren",N5,Novo,2026-11-30,2026-11-30,3,
+着る,きる,obući,N5,Novo,2026-11-30,2026-11-30,3,
+風邪,かぜ,prehlada,N5,Novo,2026-11-30,2026-11-30,3,風邪を引く; 風 = vjetar
+引く,ひく,vući,N5,Novo,2026-11-30,2026-11-30,3,風邪を引く = prehladiti se
+お茶,おちゃ,zeleni čaj,N5,Novo,2026-11-30,2026-11-30,3,
+たくさん,たくさん,mnogo,N5,Novo,2026-11-30,2026-11-30,3,
+帰る,かえる,vratiti se,N5,Klimavo,2026-11-30,2026-12-01,3,"☆; う-glagol (iznimka), žaba 🐸 → 帰って"
+聞く,きく,"slušati, pitati",N5,Klimavo,2026-11-30,2026-11-30,3,☆; miješa s 書く; 聞 = uho na vratima
+来る,くる,doći,N5,Nije sjelo,2026-11-30,2026-12-01,1,"☆; きます/きて/きた, こない"
+分かる,わかる,razumjeti,N5,Klimavo,2026-11-30,2026-12-01,3,"☆; + が, ne を; 分かって"
+浴びる,あびる,obliti se (シャワーを浴びる = tuširati se),izvan popisa,Klimavo,2026-12-01,2026-12-01,3,☆
+読書,どくしょ,čitanje (読書する = čitati),izvan popisa,Klimavo,2026-12-01,2026-12-01,3,☆
+待つ,まつ,čekati,N5,Klimavo,2026-12-01,2026-12-01,3,☆; 待って (malo っ)
+作る,つくる,napraviti,N5,Klimavo,2026-12-01,2026-12-01,3,☆; 作って
+買う,かう,kupiti,N5,Klimavo,2026-12-01,2026-12-01,3,"買って, ne 買いて"
+電車,でんしゃ,električni vlak,N5,Klimavo,2026-12-01,2026-12-01,3,☆; tipkovnica dala 電
+新幹線,しんかんせん,shinkansen (brzi vlak),izvan popisa,Novo,2026-12-01,2026-12-01,3,
+駅,えき,stanica,N5,Novo,2026-12-01,2026-12-01,3,
+切符,きっぷ,karta,N5,Novo,2026-12-01,2026-12-01,3,
+速い,はやい,brz,N5,Klimavo,2026-12-01,2026-12-01,3,☆; tipkovnica dala 葉い
+遅い,おそい,"kasan, spor",N5,Novo,2026-12-01,2026-12-01,3,
+高い,たかい,"visok, skup",N5,Novo,2026-12-01,2026-12-01,3,
+安い,やすい,jeftin,N5,Novo,2026-12-01,2026-12-01,3,
+新しい,あたらしい,nov,N5,Novo,2026-12-01,2026-12-01,3,
+古い,ふるい,star,N5,Novo,2026-12-01,2026-12-01,3,
+きれい,きれい,"lijep, čist",N5,Novo,2026-12-01,2026-12-01,3,zamka: な-pridjev → きれいでした
+便利,べんり,"koristan, praktičan",N5,Nije sjelo,2026-12-01,2026-12-01,1,☆; な-pridjev → 便利でした
+飛行機,ひこうき,zrakoplov,N5,Novo,2026-12-01,2026-12-01,3,
+昨日,きのう,jučer,N5,Novo,2026-12-01,2026-12-01,3,
+去年,きょねん,prošle godine,N5,Klimavo,2026-12-01,2026-12-01,3,☆; malo ょ
+昔,むかし,"stara vremena, nekoć",N4,Novo,2026-12-01,2026-12-01,3,
+今,いま,sada,N5,Novo,2026-12-01,2026-12-01,3,
+乗る,のる,"ukrcati se, voziti se",N5,Klimavo,2026-12-01,2026-12-01,3,☆; 電車に乗る
+バス,バス,autobus,N5,Novo,2026-12-01,2026-12-01,3,
+今朝,けさ,jutros,N5,Klimavo,2026-12-01,2026-12-01,3,☆; → prošlo vrijeme
