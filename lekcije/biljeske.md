@@ -62,6 +62,7 @@ Korisniku je zabavnije učiti razgovorom nego kroz aplikaciju.
 - **Kviz u chatu** (widget s višestrukim izborom, ~12–14 pitanja). Javlja koje je promašio → Claude objasni s kvakom za pamćenje (npr. 聞 = uho 耳 na vratima 門; 帰る = かえる = žaba 🐸 koja skoči → malo っ; で = pozornica radnje). Variraj položaj točnog odgovora (ne uvijek a).
 - **Lanac s dovršavanjem:** Claude da početak rečenice + 3–4 ideje, korisnik dovrši; njegov kraj postaje početak sljedeće karike. Prazan papir mu ide teže; dovršavanje ide odlično.
 - Rado postavlja "zašto" pitanja (シャワーを浴びる = "obliti se tušem", 読書する = "raditi čitanje", です prije から) — odgovarati doslovnim prijevodom, to mu sjeda. Voli i sam formulirati pravilo (npr. のほうが = pobjednik, より = ono s čim uspoređuješ) — potvrditi.
+- **Čestica = jedna osnovna slika (2. 12.):** oduševio ga je koncept da から znači "polazište" za mjesto, vrijeme, osobu, sirovinu, redoslijed, てから i razlog (prostor → vrijeme → razlog, kao hrvatski "od"/"iz"). Česticu objašnjavati kao jednu sliku prenesenu s prostora na apstraktno, a ne kao popis značenja (で = pozornica, に = točka u koju nešto upire, から = polazište); usporediti s hrvatskim.
 - **Konjugacije: "klasika, papir i olovka"** — oblike uvježbava pisanjem rukom (na lekciji), chat i kviz služe za provjeru.
 - Kad kaže "ne obaziri se na vrijeme", ne podsjećaj ga na 45 minuta.
 - Nakon ~45 min pada koncentracija: u 2. kvizu 1. 12. 7/12 krivo, nasumični odgovori (買んだり, くらない). Tada ne davati još kviz, nego zaključiti. (Navečer 1. 12. kviz nakon ~40 min ipak 12/14.)
