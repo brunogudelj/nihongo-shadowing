@@ -23,7 +23,7 @@ Korisnik ne želi pratiti napredak u aplikaciji ni u zasebnoj tablici: **repo je
 - `lekcije/README.md`: pregled (prođeno po razinama, 📌 na redu, sljedeće s popisa) koji piše `python3 lekcije/osvjezi.py [YYYY-MM-DD]`.
 - Ocjene: Sjelo / Klimavo / Nije sjelo (+ Novo kod riječi); prazno = nije prođeno. **Intervali:** Nije sjelo → 1 dan, Klimavo → 3, Novo → 3, Sjelo → dvostruko od prošlog (najmanje 7).
 - **Na početku lekcije:** kloniraj repo, pročitaj `lekcije/README.md` i `lekcije/biljeske.md`, ponovi 2–3 gramatičke točke i nekoliko riječi s 📌, pa nova točka po redu s popisa.
-- **Kad korisnik napiše "kraj" (ili "gotovo za danas"):** upiši ocjene, zadnji_put i novi interval za sve ponovljeno i novo, dodaj nove riječi u `rijeci.csv`, ažuriraj `biljeske.md` (što smo prošli, plan), pokreni `osvjezi.py`, napravi commit i push na `main` (poruka npr. "Lekcija 2. 12.: てから, ponavljanje で/に"). Javi korisniku kad je spremljeno.
+- **Kad korisnik napiše "kraj" (ili "gotovo za danas"):** upiši ocjene, zadnji_put i novi interval za sve ponovljeno i novo, dodaj nove riječi u `rijeci.csv`, ažuriraj `biljeske.md` (što smo prošli, plan), pokreni `osvjezi.py`, napravi commit (poruka npr. "Lekcija 2. 12.: てから, ponavljanje で/に") i pošalji ga na `main`. Ako izravan push na `main` nije dopušten, otvori pull request i korisniku pošalji link da ga spoji (Merge). Javi korisniku kad je spremljeno.
 - Repo je javni: u bilješkama nema osobnih podataka, samo napredak u japanskom.
 
 ## Gramatika po popisu: sažetak (stanje 1. 12. 2026.; aktualno je u `gramatika.csv`)
