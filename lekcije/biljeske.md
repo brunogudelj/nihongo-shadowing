@@ -52,6 +52,17 @@ Korisniku je zabavnije učiti razgovorom nego kroz aplikaciju.
 - Claude u chatu koristi repo `brunogudelj/nihongo-shadowing` (klonira ga sam): priče `content/stories/<tema>/NNN.json` (rečenice, prijevod, uloge riječi), snimke `content/audio/<tema>-NNN-<rečenica>.mp3` (može ih poslati korisniku), izgovor riječi `public/izgovor/`.
 - Aplikacija ostaje za: shadowing (brzine, petlja), FSRS ponavljanje riječi, konjugator, stranicu Pisanje.
 
+## Što korisniku najviše odgovara (rekao 2. 12. 2026.)
+- **Kvizovi** u chatu: sviđaju mu se, koristiti ih redovito.
+- **Format zadatka:** prvo riječi (s čitanjem) i kratko objašnjenje gramatike, zatim **3 rečenice za prijevod**. Taj format mu se sviđa, držati ga se.
+- Flashcards (kartice za učenje u kvizu) još nije pravo probao; može ih se ponuditi, ali nisu glavni format.
+- **Zvuk:** želi čuti riječi i rečenice. Vidi "Zvuk na lekciji" ispod.
+
+## Zvuk na lekciji
+- **Riječi i oblici:** u repou su gotove snimke (Azure, glas Nanami) za sve riječi iz `data/rijeci.json` i sve oblike iz konjugatora (npr. かえる, かえって, きて, こない) u `public/izgovor/`. `node lekcije/zvuk.mjs かえる かえって` ispiše putanju; datoteku kopiraj pod čitljivim imenom (npr. `帰って-かえって.mp3`) i pošalji korisniku. Uz nove riječi na lekciji pošalji njihove snimke. Riječi izvan popisa (npr. しんかんせん) nemaju snimku.
+- **Rečenice iz priča:** `content/audio/<tema>-NNN-<rečenica>.mp3`, može se poslati.
+- **Nove rečenice s lekcije:** gotove snimke nema (Azure ključ je samo u GitHub Secrets / Codespaceu). Zasad: Google Translate (korisnik zalijepi rečenicu i pusti zvuk). Moguća dorada ako korisnik zatraži: GitHub Action koji iz `lekcije/` izgovori rečenice s lekcije (besplatni Azure).
+
 ## Što korisniku pali (30. 11. – 1. 12. 2026.)
 - **Kviz u chatu** (widget s višestrukim izborom, ~12–14 pitanja). Javlja koje je promašio → Claude objasni s kvakom za pamćenje (npr. 聞 = uho 耳 na vratima 門; 帰る = かえる = žaba 🐸 koja skoči → malo っ; で = pozornica radnje). Variraj položaj točnog odgovora (ne uvijek a).
 - **Lanac s dovršavanjem:** Claude da početak rečenice + 3–4 ideje, korisnik dovrši; njegov kraj postaje početak sljedeće karike. Prazan papir mu ide teže; dovršavanje ide odlično.
