@@ -1,5 +1,6 @@
 import { lazy, Suspense, useState } from 'react'
 import BackupPanel from './BackupPanel'
+import { FEATURES } from './features'
 import StoryPlayer from './StoryPlayer'
 import Stories from './Stories'
 import TodayPlan from './TodayPlan'
@@ -59,9 +60,9 @@ function App() {
   return (
     <main className="min-h-dvh bg-stone-50 p-6 text-stone-900">
       <h1 className="mb-6 text-center text-sm text-stone-400">Nihongo Shadowing</h1>
-      <TodayPlan onOpen={setSessionId} />
+      {FEATURES.sesija && <TodayPlan onOpen={setSessionId} />}
       <div className="flex flex-col gap-3">
-        {CARDS.map((c) => (
+        {CARDS.filter((c) => FEATURES[c.screen]).map((c) => (
           <button
             key={c.screen}
             onClick={() => setScreen(c.screen)}
