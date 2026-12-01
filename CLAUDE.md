@@ -126,6 +126,11 @@ public/          # manifest, ikone, service worker
 
 **Od koraka 8 dalje vrijedi `docs/specifikacija-dorade.md`** (dorade s kriterijima "gotovo kada"), uz plan učenja `docs/japanski-plan-ucenja.md`. Dogovoreni redoslijed: 1 (izvoz/uvoz) → 1K (konjugator Znao/Nisam) → 1V (vodič, 75 min, u malim dijelovima) → ostalo redom iz specifikacije. Pravila vodiča pokrivena su testovima (Vitest).
 
+## Lekcije u chatu (claude.ai)
+- Korisnik uči gramatiku i riječi u razgovoru s Claudeom na claude.ai, ne u aplikaciji.
+- **Sve o tim lekcijama je u mapi `lekcije/`** (bilješke, napredak gramatike i riječi, plan). Repo je glavno mjesto.
+- Na početku lekcije pročitaj `lekcije/README.md` i `lekcije/biljeske.md`; na kraju lekcije ih ažuriraj i napravi commit (upute su u `lekcije/biljeske.md`).
+
 ## Što NE radimo
 - Ne vježbamo pisanje u aplikaciji (nema KanjiVG, crtanja znakova ni tipkanja odgovora na japanskom).
   Iznimka: stranica "Pisanje" prikazuje plan pisanja kane **na papiru** (`data/pisanje-plan.json`) i samo skriva/otkriva rješenja.

@@ -1,0 +1,281 @@
+id,oblik,razina,ocjena,prvi_put,zadnji_put,interval_dana,plan,biljeska,znacenje_en
+wa,〜は,N5,,,,,,"korišteno usput, nije posebno obrađeno",as for; marks the topic of the sentence
+ga-subject,〜が（subject）,N5,,,,,,"korišteno usput, nije posebno obrađeno",marks the subject; points out new or focused information
+o,〜を,N5,,,,,,"korišteno usput, nije posebno obrađeno",marks the direct object of a verb; marks a place moved through or left
+ni-time,〜に（time）,N5,,,,,,,at; on; in (a specific point in time)
+ni-destination,〜に（destination）,N5,Klimavo,2026-12-01,2026-12-01,3,,に = gdje nešto jest / kamo ideš,to; into (the destination of movement)
+ni-location,〜に（place of existence）,N5,Klimavo,2026-12-01,2026-12-01,3,,今朝〜にいました,in; at; on (where someone or something is)
+ni-indirect-object,〜に（indirect object）,N5,,,,,,,to (the person who receives or is the target of an action)
+ni-frequency,〜に（frequency）,N5,,,,,,,per; in (how many times within a period)
+e,〜へ,N5,,,,,,,to; toward (the direction of movement)
+de-place,〜で（place of action）,N5,Nije sjelo,2026-12-01,2026-12-01,1,,ザグレブに乗りました → で; で = pozornica radnje,at; in (the place where an action happens)
+de-means,〜で（means）,N5,,,,,,,"by; with; in (means, tool, method or language)"
+to-and,〜と（and）,N5,,,,,,,and (joining nouns in a complete list)
+to-with,〜と（with）,N5,,,,,,,with; together with (a partner in an action)
+ya,〜や,N5,,,,,,,and (giving some examples out of more); ... and so on
+ka-or,〜か（or）,N5,,,,,,,or (a choice between nouns)
+mo,〜も,N5,,,,,,,also; too; (with a negative) not ... either; neither ... nor
+no,〜の（possessive）,N5,,,,,,,"'s; of (possession, belonging or description)"
+kara-from,〜から（from）,N5,,,,,,,from (a starting point in time or place)
+made,〜まで（until）,N5,,,,,,,until; up to; as far as
+ka-question,〜か（question）,N5,,,,,,,(question marker) turns a sentence into a question
+ne,〜ね,N5,,,,,,,isn't it?; right? (seeking agreement or sharing a feeling)
+yo,〜よ,N5,,,,,,,you know; I tell you (giving new information or emphasis)
+yori,〜より,N5,Sjelo,2026-12-01,2026-12-01,7,,より = ono s čim uspoređuješ,than (the standard of comparison)
+no-hou-ga-yori,〜の方が〜より,N5,Sjelo,2026-12-01,2026-12-01,7,,sam formulirao: のほうが = pobjednik,X is more ... than Y
+to-to-dochira-ga,〜と〜とどちらが,N5,Klimavo,2026-12-01,2026-12-01,3,,,"which is more ..., X or Y?"
+no-naka-de-ga-ichiban,〜の中で〜が一番,N5,,,,,3,,... is the most ... among/of
+desu,〜です,N5,,,,,,"korišteno usput, nije posebno obrađeno",is; am; are (polite copula)
+da,〜だ,N5,,,,,,,is; am; are (plain copula)
+de-wa-arimasen-ja-nai,〜ではありません / 〜じゃない,N5,,,,,,,is not; am not; are not
+deshita,〜でした,N5,Nije sjelo,2026-12-01,2026-12-01,1,,便利いでした → 便利でした (な-pridjev),was; were (polite past copula)
+masu,〜ます,N5,,,,,,"korišteno usput, nije posebno obrađeno",polite non-past verb ending (do; will do)
+masen,〜ません,N5,,,,,,"korišteno usput, nije posebno obrađeno",do not; will not (polite negative)
+mashita,〜ました,N5,,,,,,"korišteno usput, nije posebno obrađeno",did (polite past)
+masen-deshita,〜ませんでした,N5,,,,,,,did not (polite past negative)
+nai,〜ない,N5,Klimavo,2026-11-02,2026-11-02,3,,lijepi na rječnički oblik (見るない),do not; will not (plain negative of verbs)
+ta,〜た,N5,Klimavo,2026-12-01,2026-12-01,3,,"って-grupa (帰た, 分かた) i 来る nisu sjeli",did (plain past of verbs)
+mashou,〜ましょう,N5,,,,,,,let's (do)
+mashou-ka,〜ましょうか,N5,,,,,,,shall I ...?; shall we ...?
+masen-ka,〜ませんか,N5,,,,,,,won't you ...?; would you like to ...? (polite invitation)
+tai,〜たい,N5,Klimavo,2026-11-05,2026-11-05,3,,3.–7. 11.; たい / たくない,want to (do)
+ga-hoshii,〜がほしい,N5,,,,,,,want (something)
+o-kudasai,〜をください,N5,,,,,,,please give me (something); I'll have
+te-kudasai,〜てください,N5,,,,,,,please (do)
+naide-kudasai,〜ないでください,N5,,,,,,,please don't (do)
+te-mo-ii,〜てもいい,N5,,,,,,,may; it's okay to
+te-wa-ikenai,〜てはいけない,N5,,,,,,,must not; may not
+nakereba-naranai-nakute-wa-ikenai,〜なければならない / 〜なくてはいけない,N5,,,,,,,must; have to
+nakute-mo-ii,〜なくてもいい,N5,,,,,,,don't have to; need not
+te-iru,〜ている,N5,,,,,2,,be doing (ongoing action); be in a state (result of a change); do regularly
+te,〜て,N5,Klimavo,2026-12-01,2026-12-01,3,,"sigurno: る-glagoli, んで, いて, して; nije: って-grupa, 来る",and; and then (linking actions in order)
+te-kara,〜てから,N5,,,,,1,,after doing; (do A) and then (B); since
+tari-tari-suru,〜たり〜たりする,N5,Klimavo,2026-11-30,2026-12-01,3,,30. 11. bez greške; 1. 12. greške s う-glagolima (話たり),"do things like A and B; sometimes A, sometimes B"
+ta-koto-ga-aru,〜たことがある,N5,Klimavo,2026-11-05,2026-11-05,3,,3.–7. 11.; たことがない,have (ever) done; have the experience of doing
+mae-ni,〜前に,N5,Klimavo,2026-11-02,2026-11-30,3,,zaboravlja に; ponovljeno 30. 11.,before (doing); before (an event); ago
+ato-de,〜後で,N5,Klimavo,2026-11-02,2026-11-02,3,,,after (doing); after (an event)
+nagara,〜ながら（while）,N5,,,,,,,while (doing two actions at the same time)
+ni-iku,〜に行く,N5,,,,,,,go (somewhere) to do
+ga-suki-ga-kirai,〜が好き / 〜が嫌い,N5,,,,,,"korišteno usput, nije posebno obrađeno",like; dislike
+ga-jouzu-ga-heta,〜が上手 / 〜が下手,N5,Klimavo,2026-11-05,2026-11-05,3,,3.–7. 11.; 生きることが下手,good at; bad at
+ga-aru-ga-iru,〜がある / 〜がいる,N5,,,,,,"korišteno usput, nije posebno obrađeno","there is; there are; have (ある for things, いる for people and animals)"
+kara-reason,〜から（reason）,N5,Klimavo,2026-11-30,2026-11-30,3,,sam tražio ponavljanje; です prije から je ok,because; since; so
+ga-but,〜が（but）,N5,,,,,,,but; although
+deshou,〜でしょう,N5,,,,,,,"probably; I think; ..., right?"
+ku-naru-ni-naru,〜くなる / 〜になる,N5,,,,,,,become; get; turn
+ni-suru,〜にする（decide）,N5,,,,,,,decide on; choose; I'll have
+mada-te-inai,まだ〜ていない,N5,,,,,5,,not yet (have done)
+mou-ta,もう〜た,N5,,,,,4,,already (have done); (in questions) yet
+amari-nai,あまり〜ない,N5,,,,,,,not very; not much; not often
+zenzen-nai,全然〜ない,N5,,,,,,,not at all; not in the least
+dake,〜だけ,N5,,,,,,,only; just
+kurai-gurai,〜くらい / 〜ぐらい（approximately）,N5,,,,,,,about; approximately (an amount or length of time)
+goro,〜ごろ,N5,,,,,,,around; about (a point in time)
+nani-mo-nai-dare-mo-nai,何も〜ない / 誰も〜ない,N5,,,,,,,nothing; nobody; not anything; not anyone
+nani-ka-dare-ka-doko-ka,何か / 誰か / どこか,N5,,,,,,,something; someone; somewhere
+kore-sore-are-dore,これ / それ / あれ / どれ,N5,,,,,,,this one; that one (near you); that one (over there); which one
+kono-sono-ano-dono,この / その / あの / どの,N5,,,,,,,this; that (near you); that ... over there; which (before a noun)
+koko-soko-asoko-doko,ここ / そこ / あそこ / どこ,N5,,,,,,,here; there (near you); over there; where
+ku-nai-katta-ku-nakatta,〜くない / 〜かった / 〜くなかった,N5,Sjelo,2026-12-01,2026-12-01,7,,"速かった, 遅かった",negative and past forms of i-adjectives (is not; was; was not)
+na-na-adjective,〜な（na-adjective）,N5,,,,,,,na-adjectives: take な before a noun and です or だ at the end of a sentence
+kute-de,〜くて / 〜で,N5,,,,,,,and (linking adjectives or nouns)
+to-iu-named,〜という（named）,N5,,,,,,,called; named
+ageru-kureru-morau,あげる / くれる / もらう,N4,,,,,,,give (to someone else); give (to me or my group); receive
+te-ageru,〜てあげる,N4,,,,,,,do something for someone (as a favor)
+te-kureru,〜てくれる,N4,,,,,,,someone does something for me (or my group)
+te-morau,〜てもらう,N4,,,,,,,have someone do something (for me); get someone to do
+te-kudasaru-te-itadaku,〜てくださる / 〜ていただく,N4,,,,,,,(honorific) someone kindly does for me; (humble) I receive the favor of someone doing
+te-iku,〜ていく,N4,,,,,,,do something and go; go on doing (from now into the future)
+te-kuru,〜てくる,N4,,,,,,,do something and come back; come doing; (change) up to now; start to
+te-shimau-chau,〜てしまう / 〜ちゃう,N4,,,,,,,finish completely; do by accident; end up doing (with regret)
+te-oku,〜ておく,N4,,,,,,,do in advance (to prepare); do and leave as is
+te-miru,〜てみる,N4,,,,,,,try doing (to see what it is like)
+te-aru,〜てある,N4,,,,,,,has been done (and stays that way); resulting state of a deliberate action
+toki,〜とき,N4,,,,,,,when; at the time when
+aida-aida-ni,〜間 / 〜間に,N4,,,,,,,while; during (the whole time); at some point during
+sou-da-appearance,〜そうだ（appearance）,N4,,,,,,,looks like; seems; looks about to
+sou-da-hearsay,〜そうだ（hearsay）,N4,,,,,,,I heard that; they say that
+rashii,〜らしい（hearsay/conjecture）,N4,,,,,,,apparently; it seems; I hear
+you-da,〜ようだ,N4,,,,,,,it seems; it appears (judging from evidence)
+mitai,〜みたい,N4,,,,,,,seems like; looks like; like (casual)
+sugiru,〜すぎる,N4,,,,,,,too; too much; excessively
+kata,〜方,N4,,,,,,,how to; way of doing
+chuu-juu,〜中,N4,,,,,,,in the middle of; during (ちゅう); throughout; all over (じゅう)
+tsumori,〜つもり,N4,,,,,,,intend to; plan to
+yotei,〜予定,N4,,,,,,,plan to; be scheduled to
+koto-ni-suru,〜ことにする,N4,Klimavo,2026-11-02,2026-11-02,3,,,decide to
+koto-ni-naru,〜ことになる,N4,Klimavo,2026-11-02,2026-11-02,3,,,it has been decided that; it turns out that
+koto-ga-dekiru,〜ことができる,N4,Klimavo,2026-11-02,2026-11-02,3,,kalup je glavni glagol,can; be able to; be possible to
+eru-rareru-potential,〜える / 〜られる（potential）,N4,Klimavo,2026-11-05,2026-11-05,3,,"3.–7. 11.; 信じられない, ら抜き",can; be able to (potential form)
+reru-rareru-passive,〜れる / 〜られる（passive）,N4,,,,,,,be done (by someone); passive voice
+seru-saseru,〜せる / 〜させる,N4,,,,,,,make someone do; let someone do (causative)
+serareru-saserareru,〜せられる / 〜させられる,N4,,,,,,,be made to do (against one's will)
+ou-you,〜おう / 〜よう,N4,,,,,,,let's (casual); I'll (volitional form)
+you-to-omou,〜(よ)うと思う,N4,,,,,,,be thinking of doing; plan to
+e-ro,〜え / 〜ろ,N4,,,,,,,do it! (imperative form; blunt command)
+na-prohibition,〜な（prohibition）,N4,,,,,,,don't! (strong prohibition)
+nasai,〜なさい,N4,,,,,,,"do (instruction from a parent, teacher, etc.)"
+ba,〜ば,N4,,,,,,,if
+tara,〜たら,N4,,,,,,,if; when; after
+nara,〜なら,N4,,,,,,,if (it's the case that); if you're talking about
+to,〜と（conditional）,N4,,,,,,,when; if; whenever (natural or automatic result)
+te-mo-de-mo,〜ても / 〜でも,N4,,,,,,,even if; even though
+noni-although,〜のに（although）,N4,,,,,,,although; even though (with surprise or dissatisfaction)
+noni-purpose,〜のに（purpose）,N4,,,,,,,"for; in order to (with use, time or cost)"
+node,〜ので,N4,,,,,,,because; since
+te-reason,〜て（reason）,N4,,,,,,,because; so (cause of a feeling or state)
+shi,〜し,N4,,,,,,,and what's more; and besides (listing reasons)
+kedo-keredomo,〜けど / 〜けれども,N4,,,,,,,but; although; (soft lead-in)
+tame-ni,〜ために,N4,,,,,,,in order to; for (the sake of); because of
+you-ni,〜ように（purpose）,N4,,,,,,,so that; in order that
+you-ni-suru,〜ようにする,N4,,,,,,,try to; make sure to; make a habit of
+you-ni-naru,〜ようになる,N4,,,,,,,come to; reach the point where (change in ability or habit)
+te-hoshii,〜てほしい,N4,,,,,,,want someone to do
+tagaru,〜たがる,N4,,,,,,,(someone else) wants to
+garu,〜がる,N4,,,,,,,(someone else) feels; shows signs of feeling
+kamo-shirenai,〜かもしれない,N4,,,,,,,might; may; possibly
+darou,〜だろう,N4,,,,,,,probably; I suppose (plain form of でしょう)
+hazu-da,〜はずだ,N4,,,,,,,should be; is expected to (based on reasoning)
+hazu-ga-nai,〜はずがない,N4,,,,,,,can't be; there's no way that
+n-desu-no-desu,〜んです / 〜のです,N4,,,,,,,it's that ...; (explaining or asking for an explanation)
+ka-dou-ka,〜かどうか,N4,,,,,,,whether or not
+ka-embedded-question,〜か（embedded question）,N4,,,,,,,"embedded question (what, where, who, etc.)"
+to-omou,〜と思う,N4,,,,,,,I think that
+to-iu-say,〜と言う,N4,,,,,,,say that; tell (quotation)
+shika-nai,〜しか〜ない,N4,,,,,,,only; nothing but
+bakari,〜ばかり,N4,,,,,,,nothing but; only; all
+ta-bakari,〜たばかり,N4,,,,,,,have just done
+tokoro-da,〜ところだ,N4,,,,,,,be about to; be in the middle of; have just done
+yasui-nikui,〜やすい / 〜にくい,N4,,,,,,,easy to; hard to
+hajimeru-owaru-tsuzukeru,〜始める / 〜終わる / 〜続ける,N4,,,,,,,start doing; finish doing; keep doing
+dasu,〜出す,N4,,,,,,,suddenly start doing; burst out
+hodo-nai,〜ほど〜ない,N4,,,,,,,not as ... as
+nakanaka-nai,なかなか〜ない,N4,,,,,,,not easily; just won't; not readily
+zutsu,〜ずつ,N4,,,,,,,each; at a time; little by little
+mo-emphasis,〜も（emphasis）,N4,,,,,,,as many as; as much as; (with a negative) not even one
+made-ni,〜までに,N4,,,,,,,by (a deadline); before
+koto-ga-aru,〜ことがある,N4,,,,,,,sometimes; there are times when
+nai-to-ikenai-nakucha,〜ないといけない / 〜なくちゃ,N4,,,,,,,have to; must (conversational)
+sasete-kudasai,〜させてください,N4,,,,,,,please let me (do)
+sonkeigo,尊敬語,N4,,,,,,,honorific verbs; respectful language for others' actions
+kenjougo,謙譲語,N4,,,,,,,humble verbs; modest language for one's own actions
+o-ni-naru,お〜になる,N4,,,,,,,(honorific) someone respected does
+o-suru,お〜する,N4,,,,,,,(humble) I do (for someone respected)
+de-gozaimasu,〜でございます,N4,,,,,,,is; am; are (very polite copula)
+te-mo-kamawanai,〜ても構わない,N4,,,,,,,don't mind if; it's fine if
+no-koto-nominalizer,〜の / 〜こと（nominalizer）,N4,Klimavo,2026-11-02,2026-11-02,3,,こと / もの / の; otad nije ponavljano,the act of doing (turns a verb phrase into a noun)
+ba-yokatta,〜ばよかった,N4,,,,,,,should have (done); I wish I had
+tara-dou,〜たらどう,N4,,,,,,,why don't you ...?; how about ...?
+hou-ga-ii,〜ほうがいい,N4,,,,,,,had better; should
+toka-toka,〜とか〜とか,N4,,,,,,,"things like A and B; A, B and so on (casual)"
+nado,〜など,N4,,,,,,,etc.; and so on; such as
+de-mo-suggestion,〜でも（suggestion）,N4,,,,,,,or something (softening a suggestion)
+sa,〜さ,N4,,,,,,,-ness (turns an adjective into a noun of degree)
+me,〜目,N4,,,,,,,"-th (ordinal: first, second, third ...)"
+oki-ni,〜おきに,N4,,,,,,,every other; at intervals of
+ku-suru-ni-suru,〜くする / 〜にする（make）,N4,,,,,,,make (something) ...; change something to a state
+ga-suru,〜がする,N4,,,,,,,"(a smell, sound, taste or feeling) is perceived"
+kana-kashira,〜かな / 〜かしら,N4,,,,,,,I wonder
+te-kuremasen-ka-te-itadakemasen-ka,〜てくれませんか / 〜ていただけませんか,N4,,,,,,,could you please ...? (polite request)
+naide,〜ないで,N4,,,,,,,without doing; instead of doing
+wake-da,〜わけだ,N3,,,,,,,no wonder; that's why; it follows that
+wake-de-wa-nai,〜わけではない,N3,,,,,,,it doesn't mean that; it's not that; not necessarily
+wake-ga-nai,〜わけがない,N3,,,,,,,there's no way that; cannot possibly
+wake-ni-wa-ikanai,〜わけにはいかない,N3,,,,,,,can't afford to; can't very well; must not (for social or moral reasons)
+mono-da,〜ものだ,N3,,,,,,,it's natural that; one should; used to (nostalgia); how ...! (deep feeling)
+mono-de-wa-nai,〜ものではない,N3,,,,,,,one shouldn't; it's not right to
+mono-mon,〜もの / 〜もん,N3,,,,,,,because (casual excuse or self-justification)
+mono-dakara-mono-de,〜ものだから / 〜もので,N3,,,,,,,because; since (explaining or excusing a situation)
+koto-da,〜ことだ,N3,,,,,,,should; the best thing is to (advice)
+koto-wa-nai,〜ことはない,N3,Klimavo,2026-11-05,2026-11-05,3,,3.–7. 11.,there's no need to; don't have to
+koto-ni-shite-iru,〜ことにしている,N3,Klimavo,2026-11-02,2026-11-02,3,,zaboravlja に,make it a rule to; make a point of
+koto-ni-natte-iru,〜ことになっている,N3,Klimavo,2026-11-02,2026-11-02,3,,,it has been arranged that; it's the rule that; be supposed to
+koto-instruction,〜こと（instruction）,N3,,,,,,,must; do (written rule or instruction)
+you-ni-iu-you-ni-tanomu,〜ように言う / 〜ように頼む,N3,,,,,,,tell someone to do; ask someone to do (reported command or request)
+you-to-suru,〜ようとする,N3,,,,,,,try to; attempt to; be about to
+sou-ni-nai-sou-mo-nai,〜そうにない / 〜そうもない,N3,,,,,,,unlikely to; doesn't look like it will
+ippou-da,〜一方だ,N3,,,,,,,keep on -ing; more and more (change in one direction)
+ippou-de,〜一方で,N3,,,,,,,while; on the other hand; at the same time
+ni-taishite,〜に対して,N3,,,,,,,toward; against; in contrast to
+ni-tsuite,〜について,N3,,,,,,,about; concerning; regarding
+ni-yotte-ni-yoru,〜によって / 〜による,N3,,,,,,,by (agent); by means of; due to; depending on
+ni-yoru-to-ni-yoreba,〜によると / 〜によれば,N3,,,,,,,according to
+bakari-de-naku,〜ばかりでなく,N3,,,,,,,not only ... but also
+dake-de-naku,〜だけでなく,N3,,,,,,,not only ... but also
+mo-ba-mo,〜も〜ば〜も,N3,,,,,,,both ... and ...; not only ... but also
+rashii-typical-of,〜らしい（typical of）,N3,,,,,,,typical of; befitting; truly like
+ppoi,〜っぽい,N3,,,,,,,-ish; -like; tends to (casual)
+teki,〜的,N3,,,,,,,-ic; -al; in terms of
+you-na-you-ni-like,〜ような / 〜ように（like）,N3,,,,,,,like; as; such as
+marude-you-da,まるで〜ようだ,N3,,,,,,,just like; as if
+ni-chigai-nai,〜に違いない,N3,,,,,,,must be; surely; no doubt
+ni-kimatte-iru,〜に決まっている,N3,,,,,,,certainly; is bound to; of course
+ki-ga-suru,〜気がする,N3,,,,,,,have a feeling that; feel like
+zu-ni,〜ずに,N3,,,,,,,without doing
+mama,〜まま,N3,,,,,,,as it is; unchanged; while still (in a state)
+uchi-ni,〜うちに,N3,,,,,,,while (before it changes); before it's too late; in the course of
+tokoro-ni-tokoro-e-tokoro-o,〜ところに / 〜ところへ / 〜ところを,N3,,,,,,,just when; at the moment (someone arrives or something interrupts)
+ba-hodo,〜ば〜ほど,N3,,,,,,,the more ... the more
+hodo,〜ほど,N3,,,,,,,to the extent that; so ... that
+kurai-gurai-extent,〜くらい / 〜ぐらい（extent）,N3,,,,,,,to the extent that; so ... that; at least (something minimal)
+sae,〜さえ,N3,,,,,,,even
+sae-ba,〜さえ〜ば,N3,,,,,,,if only; as long as; provided that
+koso,〜こそ,N3,,,,,,,precisely; it is ... that; (strong emphasis)
+to-shite,〜として,N3,,,,,,,as; in the role or capacity of
+ni-totte,〜にとって,N3,,,,,,,for; to (from the standpoint of)
+ni-shite-wa,〜にしては,N3,,,,,,,for (considering it's); unexpectedly for
+ni-shite-mo,〜にしても,N3,,,,,,,even if; even considering; granted that
+ni-kanshite-ni-kansuru,〜に関して / 〜に関する,N3,,,,,,,regarding; concerning; related to
+ni-kurabete,〜に比べて,N3,,,,,,,compared to; in comparison with
+ni-kawatte,〜に代わって,N3,,,,,,,instead of; on behalf of; replacing
+kawari-ni,〜代わりに,N3,,,,,,,instead of; in exchange for; to make up for
+ni-shitagatte,〜に従って,N3,,,,,,,in accordance with; following; as ... (so ...)
+ni-tsurete,〜につれて,N3,,,,,,,"as (one thing changes, another changes too)"
+to-tomo-ni,〜とともに,N3,,,,,,,together with; along with; as; at the same time as
+tabi-ni,〜たびに,N3,,,,,,,every time; whenever
+goto-ni,〜ごとに,N3,,,,,,,every; each; at intervals of
+saichuu-ni,〜最中に,N3,,,,,,,right in the middle of; while (busy with)
+tsuide-ni,〜ついでに,N3,,,,,,,while (at it); on the occasion of; since one is doing it anyway
+okage-de,〜おかげで,N3,,,,,,,thanks to; because of (good result)
+sei-de,〜せいで,N3,,,,,,,"because of; due to (bad result, blame)"
+ta-totan-ta-totan-ni,〜たとたん / 〜たとたんに,N3,,,,,,,the moment; just as (something unexpected happens)
+tara-ta,〜たら〜た,N3,,,,,,,"when I did A, (I found that) B; upon doing, I discovered"
+tatte-datte,〜たって / 〜だって,N3,,,,,,,even if; no matter (casual)
+nai-koto-wa-nai,〜ないことはない,N3,,,,,,,it's not that ... not; can if necessary; not impossible
+te-shou-ga-nai-te-shikata-ga-nai,〜てしょうがない / 〜てしかたがない,N3,,,,,,,extremely; can't help (feeling); unbearably
+te-tamaranai,〜てたまらない,N3,,,,,,,unbearably; dying to; extremely (feeling)
+te-hajimete,〜てはじめて,N3,,,,,,,only after; not until
+te-bakari-iru,〜てばかりいる,N3,,,,,,,do nothing but; keep on doing (critical)
+ba-ii,〜ばいい,N3,,,,,,,should; all you need to do is; I hope (with のに/けど: I wish)
+baai-wa,〜場合（は）,N3,,,,,,,in the case of; if; in the event that
+to-sureba-to-shitara,〜とすれば / 〜としたら,N3,,,,,,,if; supposing that; assuming
+to-shite-mo,〜としても,N3,,,,,,,even if; even supposing
+toka-hearsay,〜とか（hearsay）,N3,,,,,,,I heard something like; apparently
+tte,〜って,N3,,,,,,,(casual quotation) says that; I heard; as for; what is
+to-iu-koto-da,〜ということだ,N3,,,,,,,I heard that; it means that; in other words
+to-iu-no-wa,〜というのは,N3,,,,,,,what is meant by ... is; ... means; the reason is
+to-iu-yori,〜というより,N3,,,,,,,rather than; not so much A as B
+wari-ni-wari-ni-wa,〜わりに / 〜わりには,N3,,,,,,,considering; for (unexpectedly)
+kuse-ni,〜くせに,N3,,,,,,,"even though; despite (critical, reproachful)"
+kara-ni-kakete,〜から〜にかけて,N3,,,,,,,from ... through; over (a period or area)
+buri,〜ぶり,N3,,,,,,,"for the first time in (a period); manner, way of doing"
+kke,〜っけ,N3,,,,,,,was it?; did I?; (trying to recall)
+masu-you-ni,〜ますように,N3,,,,,,,"I hope; may (wish, prayer)"
+furi-o-suru,〜ふりをする,N3,,,,,,,pretend to; act as if
+muki-muke,〜向き / 〜向け,N3,,,,,,,suitable for / aimed at; intended for
+gachi,〜がち,N3,,,,,,,tend to; be prone to; often
+gimi,〜気味,N3,,,,,,,a touch of; slightly; somewhat (in that condition)
+darake,〜だらけ,N3,,,,,,,full of; covered with; riddled with
+kiru-kirenai,〜切る / 〜切れない,N3,,,,,,,do completely; finish / can't finish; too many to
+kakeru,〜かける,N3,,,,,,,half-done; start to; be about to
+au,〜合う,N3,,,,,,,do to each other; do together
+naosu,〜直す,N3,,,,,,,redo; do over again (to fix or improve)
+zurai,〜づらい,N3,,,,,,,hard to; difficult or uncomfortable to
+beki-da-beki-de-wa-nai,〜べきだ / 〜べきではない,N3,,,,,,,should; ought to / should not
+hodo-wa-nai,〜ほど〜はない,N3,,,,,,,nothing is as ... as; there's no ... like
+shika-nai-no-choice,〜しかない,N3,,,,,,,have no choice but to; can only
+made-even,〜まで（even）,N3,,,,,,,even (an extreme case)
+tokoro-datta,〜ところだった,N3,,,,,,,almost; nearly (but didn't)
+kara-to-itte,〜からといって,N3,,,,,,,just because (... doesn't mean); simply because
+toori-ni-doori-ni,〜とおりに / 〜どおりに,N3,,,,,,,as; in the way that; exactly as
+nanka-nante,〜なんか / 〜なんて,N3,,,,,,,things like; the likes of (dismissive or humble); how ...! (surprise)
