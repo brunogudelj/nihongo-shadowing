@@ -25,6 +25,7 @@ Korisnik ne želi pratiti napredak u aplikaciji ni u zasebnoj tablici: **repo je
 - **Na početku lekcije:** kloniraj repo, pročitaj `lekcije/README.md` i `lekcije/biljeske.md`, ponovi 2–3 gramatičke točke i nekoliko riječi s 📌, pa nova točka po redu s popisa.
 - **Kad korisnik napiše "kraj" (ili "gotovo za danas"):** upiši ocjene, zadnji_put i novi interval za sve ponovljeno i novo, dodaj nove riječi u `rijeci.csv`, ažuriraj `biljeske.md` (što smo prošli, plan), pokreni `osvjezi.py`, napravi commit (poruka npr. "Lekcija 2. 12.: てから, ponavljanje で/に") i pošalji ga na `main`. Ako izravan push na `main` nije dopušten, otvori pull request i korisniku pošalji link da ga spoji (Merge). Javi korisniku kad je spremljeno.
 - Repo je javni: u bilješkama nema osobnih podataka, samo napredak u japanskom.
+- **Aplikacija čita ove tablice (od 2. 12.):** početni zaslon ima samo 3 gumba: 🎧 Shadowing, 📖 Riječi s lekcija (`rijeci.csv`), 📐 Gramatika s lekcija (`gramatika.csv`). Kad se tablice promijene na `main`, aplikacija se sama objavi s novim stanjem. Zato pazi na format CSV-a (isti stupci, datumi YYYY-MM-DD). Ostali dijelovi aplikacije su skriveni prekidačima u `src/features.ts`, ne obrisani.
 
 ## Gramatika po popisu: sažetak (stanje 1. 12. 2026.; aktualno je u `gramatika.csv`)
 - **N5 (18/81):** `mae-ni`, `ato-de`, `tai`, `ta-koto-ga-aru`, `ga-jouzu-ga-heta`, `kara-reason`, `tari-tari-suru`, `nai`, `ta`, `te` (nije sjela って-grupa i 来る), `ni-location`, `ni-destination`, `de-place`, `yori`, `no-hou-ga-yori`, `to-to-dochira-ga`, `ku-nai-katta-ku-nakatta`, `deshita` (な-pridjevi: 便利でした).
@@ -52,10 +53,17 @@ Korisniku je zabavnije učiti razgovorom nego kroz aplikaciju.
 - Claude u chatu koristi repo `brunogudelj/nihongo-shadowing` (klonira ga sam): priče `content/stories/<tema>/NNN.json` (rečenice, prijevod, uloge riječi), snimke `content/audio/<tema>-NNN-<rečenica>.mp3` (može ih poslati korisniku), izgovor riječi `public/izgovor/`.
 - Aplikacija ostaje za: shadowing (brzine, petlja), FSRS ponavljanje riječi, konjugator, stranicu Pisanje.
 
+## Što korisniku najviše odgovara (rekao 2. 12. 2026.)
+- **Kvizovi** u chatu: sviđaju mu se, koristiti ih redovito.
+- **Format zadatka:** prvo riječi (s čitanjem) i kratko objašnjenje gramatike, zatim **3 rečenice za prijevod**. Taj format mu se sviđa, držati ga se.
+- Flashcards (kartice za učenje u kvizu) još nije pravo probao; može ih se ponuditi, ali nisu glavni format.
+- **Zvuk (dogovor 2. 12.):** NE slati mp3 datoteke (ni riječi ni rečenice) i ne raditi automatiku za izgovor. Korisnik koristi **Google Translate**. Uz japanske rečenice koje Claude napiše (primjeri, ispravci, točni odgovori; ne uz korisnikove neispravljene rečenice) dodaj link 🔊: `https://translate.google.com/?sl=ja&tl=hr&op=translate&text=<rečenica, URL-kodirana>`. Na računalu može i Edge → desni klik → „Read aloud selection” (glas Nanami).
+
 ## Što korisniku pali (30. 11. – 1. 12. 2026.)
 - **Kviz u chatu** (widget s višestrukim izborom, ~12–14 pitanja). Javlja koje je promašio → Claude objasni s kvakom za pamćenje (npr. 聞 = uho 耳 na vratima 門; 帰る = かえる = žaba 🐸 koja skoči → malo っ; で = pozornica radnje). Variraj položaj točnog odgovora (ne uvijek a).
 - **Lanac s dovršavanjem:** Claude da početak rečenice + 3–4 ideje, korisnik dovrši; njegov kraj postaje početak sljedeće karike. Prazan papir mu ide teže; dovršavanje ide odlično.
 - Rado postavlja "zašto" pitanja (シャワーを浴びる = "obliti se tušem", 読書する = "raditi čitanje", です prije から) — odgovarati doslovnim prijevodom, to mu sjeda. Voli i sam formulirati pravilo (npr. のほうが = pobjednik, より = ono s čim uspoređuješ) — potvrditi.
+- **Čestica = jedna osnovna slika (2. 12.):** oduševio ga je koncept da から znači "polazište" za mjesto, vrijeme, osobu, sirovinu, redoslijed, てから i razlog (prostor → vrijeme → razlog, kao hrvatski "od"/"iz"). Česticu objašnjavati kao jednu sliku prenesenu s prostora na apstraktno, a ne kao popis značenja (で = pozornica, に = točka u koju nešto upire, から = polazište); usporediti s hrvatskim.
 - **Konjugacije: "klasika, papir i olovka"** — oblike uvježbava pisanjem rukom (na lekciji), chat i kviz služe za provjeru.
 - Kad kaže "ne obaziri se na vrijeme", ne podsjećaj ga na 45 minuta.
 - Nakon ~45 min pada koncentracija: u 2. kvizu 1. 12. 7/12 krivo, nasumični odgovori (買んだり, くらない). Tada ne davati još kviz, nego zaključiti. (Navečer 1. 12. kviz nakon ~40 min ipak 12/14.)
