@@ -13,3 +13,17 @@ export const FEATURES = {
   oblici: false, // 📐 Oblici
   pisanje: false, // ✍️ Pisanje
 } as const
+
+// Arhivirane teme priča: ne brišu se, nego se u popisu priča vide tek pod "🗄️ Arhivirano" na dnu.
+// Na vrhu ostaju priče iz tema s lekcija u chatu. Da temu vratiš gore, makni je s ovog popisa.
+export const ARHIVA: readonly string[] = [
+  'hrvatska-hrana',
+  'incheon',
+  'japanske-zeljeznice',
+  'kyushu',
+  'mirko-filipovic',
+  'putovanje-avionom',
+  'putovanje-po-japanu',
+  'ramen',
+  'vijesti',
+]

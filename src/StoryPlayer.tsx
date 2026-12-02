@@ -1,5 +1,5 @@
 import { useLiveQuery } from 'dexie-react-hooks'
-import { useEffect, useRef, useState } from 'react'
+import { useEffect, useRef, useState, type TouchEvent } from 'react'
 import { audioUrl, type ChunkInfo, type Story } from './stories'
 import AddStoryWord from './AddStoryWord'
 import { db, savePlace, setSentenceStatus, type SentenceStatus } from './db'
@@ -7,6 +7,7 @@ import { KanjiMagnifier, KanjiText } from './Kanji'
 import { useMediaSession, useWakeLock } from './practice'
 import { readSetting, writeSetting } from './settings'
 import { chunkSpans, wordAt, wordAtInFull } from './timing'
+import { swipeStep } from './swipe'
 
 const SPEEDS = [0.7, 0.85, 1]
 
@@ -291,6 +292,22 @@ export default function StoryPlayer({ story, onBack, preset }: { story: Story; o
     }
   }
 
+  // Povlačenje prstom po rečenici radi isto što i strelice ⏮ ⏭ (smjer je u swipe.ts).
+  const touchStart = useRef<{ x: number; y: number } | null>(null)
+  function onTouchStart(e: TouchEvent) {
+    const t = e.touches[0]
+    touchStart.current = e.touches.length === 1 ? { x: t.clientX, y: t.clientY } : null
+  }
+  function onTouchEnd(e: TouchEvent) {
+    const start = touchStart.current
+    touchStart.current = null
+    if (!start) return
+    const t = e.changedTouches[0]
+    const step = swipeStep(t.clientX - start.x, t.clientY - start.y)
+    const next = index + step
+    if (step && next >= 0 && next < story.sentences.length) goTo(next)
+  }
+
   // Jedan gumb za brzinu: 1× → 0.85× → 0.7× → 1×.
   function cycleSpeed() {
     chooseSpeed(SPEEDS[(SPEEDS.indexOf(speed) + SPEEDS.length - 1) % SPEEDS.length])
@@ -414,7 +431,7 @@ export default function StoryPlayer({ story, onBack, preset }: { story: Story; o
           <p className="mt-1 rounded-xl bg-amber-100 px-3 py-1.5 text-sm text-amber-900">🧭 {preset.note}</p>
         )}
 
-        <div className="flex min-h-0 flex-1 flex-col overflow-y-auto py-2">
+        <div className="flex min-h-0 flex-1 flex-col overflow-y-auto py-2" onTouchStart={onTouchStart} onTouchEnd={onTouchEnd}>
         <div className="m-auto flex w-full flex-col items-center gap-4 text-center">
           {hidden ? (
             <>
@@ -456,6 +473,23 @@ export default function StoryPlayer({ story, onBack, preset }: { story: Story; o
                 })}
               </p>
               {waiting && <p className="-mt-4 text-lg font-semibold text-red-700">🗣️ Ponovi</p>}
+              {/* Čisto: na zahtjev samo običan hrvatski prijevod, bez romajija i doslovnog prijevoda. */}
+              {showTranslation ? (
+                <button
+                  onClick={() => setShowTranslation(false)}
+                  lang="hr"
+                  className="max-w-xl rounded-2xl px-4 py-2 text-lg text-stone-800 active:bg-stone-200"
+                >
+                  {sentence.hr}
+                </button>
+              ) : (
+                <button
+                  onClick={() => setShowTranslation(true)}
+                  className="rounded-full px-4 py-2 text-stone-500 active:bg-stone-200"
+                >
+                  Prikaži prijevod
+                </button>
+              )}
             </>
           ) : (
             <>

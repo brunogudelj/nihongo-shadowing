@@ -4,7 +4,7 @@ import { FEATURES } from './features'
 import StoryPlayer from './StoryPlayer'
 import Stories from './Stories'
 import TodayPlan from './TodayPlan'
-import { stories } from './stories'
+import { activeStories, stories } from './stories'
 
 // Riječi, moje riječi i konjugator nose velike popise, pa se učitavaju tek kad se otvore.
 const Conjugator = lazy(() => import('./Conjugator'))
@@ -20,7 +20,7 @@ const SessionRun = lazy(() => import('./Training').then((m) => ({ default: m.Ses
 type Screen = 'price' | 'lekcije-rijeci' | 'lekcije-gramatika' | 'rijeci' | 'moje' | 'ponavljanje' | 'konjugator' | 'oblici' | 'pisanje' | 'trening' | 'trening-kratki'
 
 const CARDS: { screen: Exclude<Screen, 'trening' | 'trening-kratki'>; title: string; text: string }[] = [
-  { screen: 'price', title: '🎧 Shadowing', text: `${stories.length} priče: slušaj i ponavljaj naglas` },
+  { screen: 'price', title: '🎧 Shadowing', text: activeStories.length ? `${activeStories.length} priče s lekcija: slušaj i ponavljaj` : 'Priče s lekcija i arhiva starih priča' },
   { screen: 'lekcije-rijeci', title: '📖 Riječi s lekcija', text: 'Riječi koje smo radili u chatu, s izgovorom' },
   { screen: 'lekcije-gramatika', title: '📐 Gramatika s lekcija', text: 'Gramatika koju smo prošli, i što je na redu' },
   { screen: 'rijeci', title: '📖 Riječi', text: 'Svih 1304 riječi N5 + N4, s izgovorom' },

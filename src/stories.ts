@@ -1,4 +1,5 @@
 // Učitava sve priče iz content/stories/ i njihov zvuk iz content/audio/.
+import { ARHIVA } from './features'
 // Nova priča se pojavi u aplikaciji sama, bez izmjene koda.
 
 // kind: čestica, kopula ili nastavak za konjugaciju (za isticanje); bez oznake = osnova riječi.
@@ -62,6 +63,10 @@ const audioFiles = import.meta.glob<string>('../content/audio/*.mp3', {
 })
 
 export const stories: Story[] = Object.values(storyFiles).sort((a, b) => a.id.localeCompare(b.id))
+
+// Priče iz tema s lekcija su gore, stare teme su u arhivi (popis ARHIVA u features.ts).
+export const activeStories = stories.filter((s) => !ARHIVA.includes(s.theme))
+export const archivedStories = stories.filter((s) => ARHIVA.includes(s.theme))
 
 export function audioUrl(name: string): string | undefined {
   return audioFiles[`../content/audio/${name}`]

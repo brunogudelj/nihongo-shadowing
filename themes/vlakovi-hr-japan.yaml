@@ -1,0 +1,48 @@
+# Tema s lekcije u chatu (1. 12. 2026.): vlakovi u Hrvatskoj i Japanu, usporedba.
+# Prva priča za shadowing iz lekcija; gradi se na onome što smo radili, malo prošireno vremenom i mjestom.
+
+naziv: Vlakovi u Hrvatskoj i Japanu
+opis: >
+  U prvom licu: putovao sam vlakom u Japanu i u Hrvatskoj pa uspoređujem.
+  Japanski vlakovi i shinkansen su brzi, novi i čisti, ali karte su skupe.
+  Hrvatski vlakovi su stari i spori, ali jeftini. Jutros sam bio na stanici u Zagrebu,
+  jučer sam se vozio vlakom, prošle godine sam bio u Japanu. Na kraju kratko: koji je bolji.
+
+gramatika: AはBより～です, Bのほうが～です, AとBと、どちらが～ですか, prošlo vrijeme pridjeva (～かったです, ～でした), で (mjesto radnje) i に (mjesto postojanja, 乗る)
+
+upute: >
+  Ovo je priča za učenika koji je upravo prošao ovu gramatiku na lekciji, pa neka bude jednostavna i jasna.
+  Koristi riječi s lekcije: 電車, 新幹線, 駅, 切符, 速い, 遅い, 高い, 安い, 新しい, 古い, きれい, 便利,
+  飛行機, 昨日, 去年, 昔, 今, 今朝, 乗る, バス.
+  Vrijeme (昨日, 去年, 昔, 今朝, 今) stavi na početak rečenice, bez čestice.
+  Barem jednom: ～より～です, ～のほうが～です, どちらが～ですか, い-pridjev u prošlom vremenu (速かったです ili 安かったです),
+  な-pridjev u prošlom vremenu (便利でした ili きれいでした), ザグレブで + radnja, 電車に乗りました, 駅にいました.
+  Neka priča sadrži i ove dvije rečenice (smisao, ne nužno doslovno):
+  "Nekad su hrvatski vlakovi bili jeftiniji nego sad." (今より) i
+  "Jučer sam se u Zagrebu vozio vlakom jer je bio jeftiniji od autobusa." (で, より, ～かったから).
+
+kljucne_rijeci:
+  - 電車      # vlak
+  - 新幹線    # shinkansen
+  - 駅        # stanica
+  - 切符      # karta
+  - 速い      # brz
+  - 安い      # jeftin
+  - 便利      # praktičan
+
+vlastita_imena:
+  - ja: 日本
+    citanje: にほん
+    hr: Japan
+  - ja: クロアチア
+    hr: Hrvatska
+  - ja: ザグレブ
+    hr: Zagreb
+  - ja: 東京
+    citanje: とうきょう
+    hr: Tokio
+
+dodatni_rjecnik:
+  - ja: 新幹線
+    citanje: しんかんせん
+    hr: shinkansen (brzi vlak)
