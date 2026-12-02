@@ -1,0 +1,1811 @@
+{
+  "id": "vlakovi-hr-japan-001",
+  "theme": "vlakovi-hr-japan",
+  "level": "light",
+  "model": "claude-opus-5-5",
+  "created": "2026-12-02",
+  "needs_review": [],
+  "fond": {
+    "pokrivenost": 97.7,
+    "izvan_popisa": [
+      "ほう (rečenica 8)"
+    ]
+  },
+  "trosak_usd": 0.345,
+  "title_ja": "日本とクロアチアの電車",
+  "title_hr": "Vlakovi u Japanu i Hrvatskoj",
+  "sentences": [
+    {
+      "ja": "去年、日本で新幹線に乗りました。",
+      "hr": "Prošle godine sam se u Japanu vozio shinkansenom.",
+      "chunks": [
+        "去年、",
+        "日本で",
+        "新幹線に",
+        "乗りました。"
+      ],
+      "chunk_info": [
+        {
+          "literal_hr": "prošle godine",
+          "role": "vrijeme",
+          "grammar_hr": "vrijeme bez čestice",
+          "formula": "去年 (きょねん, kyonen)",
+          "rule_hr": "Riječi kao 去年, 昨日, 今朝 stoje na početku rečenice bez čestice に.",
+          "formula_hr": "Kaže kada se vožnja dogodila."
+        },
+        {
+          "literal_hr": "u Japanu",
+          "role": "mjesto",
+          "grammar_hr": "で: mjesto radnje",
+          "formula": "日本 (にほん, nihon) + で (de)",
+          "rule_hr": "Čestica で označava mjesto gdje se radnja događa.",
+          "formula_hr": "Vožnja se dogodila u Japanu."
+        },
+        {
+          "literal_hr": "u shinkansen",
+          "role": "mjesto",
+          "grammar_hr": "に uz glagol 乗る",
+          "formula": "新幹線 (しんかんせん, shinkansen) + に (ni) + 乗る (のる, noru)",
+          "rule_hr": "Uz glagol 乗る ono u što ulazimo dobiva česticu に, ne を.",
+          "formula_hr": "Ušao sam u shinkansen i vozio se njime."
+        },
+        {
+          "literal_hr": "vozio sam se",
+          "role": "glagol",
+          "grammar_hr": "",
+          "formula": "",
+          "rule_hr": "",
+          "formula_hr": ""
+        }
+      ],
+      "words": [
+        {
+          "text": "去年",
+          "lemma": "去年",
+          "reading": "きょねん",
+          "role": "vrijeme",
+          "explanation_hr": "Prošle godine; stoji bez čestice.",
+          "romaji": "kyonen",
+          "furigana": [
+            {
+              "text": "去年",
+              "reading": "きょねん"
+            }
+          ]
+        },
+        {
+          "text": "、",
+          "lemma": "、",
+          "reading": "、",
+          "role": "interpunkcija",
+          "explanation_hr": "Zarez.",
+          "romaji": ",",
+          "furigana": [
+            {
+              "text": "、"
+            }
+          ]
+        },
+        {
+          "text": "日本",
+          "lemma": "日本",
+          "reading": "にほん",
+          "role": "mjesto",
+          "explanation_hr": "Japan.",
+          "romaji": "nihon",
+          "furigana": [
+            {
+              "text": "日本",
+              "reading": "にほん"
+            }
+          ]
+        },
+        {
+          "text": "で",
+          "lemma": "で",
+          "reading": "で",
+          "role": "cestica",
+          "explanation_hr": "Označava mjesto radnje: u Japanu.",
+          "romaji": "de",
+          "furigana": [
+            {
+              "text": "で",
+              "kind": "cestica"
+            }
+          ]
+        },
+        {
+          "text": "新幹線",
+          "lemma": "新幹線",
+          "reading": "しんかんせん",
+          "role": "imenica",
+          "explanation_hr": "Shinkansen, japanski brzi vlak.",
+          "romaji": "shinkansen",
+          "furigana": [
+            {
+              "text": "新幹線",
+              "reading": "しんかんせん"
+            }
+          ]
+        },
+        {
+          "text": "に",
+          "lemma": "に",
+          "reading": "に",
+          "role": "cestica",
+          "explanation_hr": "Uz 乗る označava u što ulazimo.",
+          "romaji": "ni",
+          "furigana": [
+            {
+              "text": "に",
+              "kind": "cestica"
+            }
+          ]
+        },
+        {
+          "text": "乗りました",
+          "lemma": "乗る",
+          "reading": "のりました",
+          "role": "glagol",
+          "explanation_hr": "乗る (voziti se, ući u vozilo) + ました, uljudni prošli oblik.",
+          "romaji": "norimashita",
+          "furigana": [
+            {
+              "text": "乗",
+              "reading": "の"
+            },
+            {
+              "text": "りました",
+              "kind": "nastavak"
+            }
+          ]
+        },
+        {
+          "text": "。",
+          "lemma": "。",
+          "reading": "。",
+          "role": "interpunkcija",
+          "explanation_hr": "Točka.",
+          "romaji": ".",
+          "furigana": [
+            {
+              "text": "。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ja": "新幹線は速くて便利でしたが、切符は高かったです。",
+      "hr": "Shinkansen je bio brz i praktičan, ali karta je bila skupa.",
+      "chunks": [
+        "新幹線は",
+        "速くて",
+        "便利でしたが、",
+        "切符は",
+        "高かったです。"
+      ],
+      "chunk_info": [
+        {
+          "literal_hr": "shinkansen",
+          "role": "subjekt",
+          "grammar_hr": "",
+          "formula": "",
+          "rule_hr": "",
+          "formula_hr": ""
+        },
+        {
+          "literal_hr": "brz i",
+          "role": "opis",
+          "grammar_hr": "te-oblik i-pridjeva",
+          "formula": "速い (はやい, hayai) → 速くて (はやくて, hayakute)",
+          "rule_hr": "i-pridjev: zadnji い → くて.",
+          "formula_hr": "Veže dva opisa: brz i praktičan."
+        },
+        {
+          "literal_hr": "bio praktičan, ali",
+          "role": "glagol",
+          "grammar_hr": "prošlo vrijeme na-pridjeva",
+          "formula": "便利です (べんりです, benri desu) → 便利でした (べんりでした, benri deshita)",
+          "rule_hr": "na-pridjev: です → でした; が ovdje znači 'ali'.",
+          "formula_hr": "Shinkansen je bio praktičan, ali slijedi nešto loše."
+        },
+        {
+          "literal_hr": "karta",
+          "role": "subjekt",
+          "grammar_hr": "",
+          "formula": "",
+          "rule_hr": "",
+          "formula_hr": ""
+        },
+        {
+          "literal_hr": "bila je skupa",
+          "role": "glagol",
+          "grammar_hr": "prošlo vrijeme i-pridjeva",
+          "formula": "高い (たかい, takai) → 高かったです (たかかったです, takakatta desu)",
+          "rule_hr": "i-pridjev: zadnji い → かった, zatim です.",
+          "formula_hr": "Karta je tada bila skupa."
+        }
+      ],
+      "words": [
+        {
+          "text": "新幹線",
+          "lemma": "新幹線",
+          "reading": "しんかんせん",
+          "role": "subjekt",
+          "explanation_hr": "Shinkansen, brzi vlak.",
+          "romaji": "shinkansen",
+          "furigana": [
+            {
+              "text": "新幹線",
+              "reading": "しんかんせん"
+            }
+          ]
+        },
+        {
+          "text": "は",
+          "lemma": "は",
+          "reading": "は",
+          "role": "cestica",
+          "explanation_hr": "Označava temu: o shinkansenu.",
+          "romaji": "wa",
+          "furigana": [
+            {
+              "text": "は",
+              "kind": "cestica"
+            }
+          ]
+        },
+        {
+          "text": "速くて",
+          "lemma": "速い",
+          "reading": "はやくて",
+          "role": "pridjev",
+          "explanation_hr": "速い (brz) u te-obliku: brz i...",
+          "romaji": "hayakute",
+          "furigana": [
+            {
+              "text": "速",
+              "reading": "はや"
+            },
+            {
+              "text": "くて",
+              "kind": "nastavak"
+            }
+          ]
+        },
+        {
+          "text": "便利でした",
+          "lemma": "便利",
+          "reading": "べんりでした",
+          "role": "pridjev",
+          "explanation_hr": "便利 (praktičan) + でした, prošlo vrijeme na-pridjeva.",
+          "romaji": "benri deshita",
+          "furigana": [
+            {
+              "text": "便利",
+              "reading": "べんり"
+            },
+            {
+              "text": "でした",
+              "kind": "kopula"
+            }
+          ]
+        },
+        {
+          "text": "が",
+          "lemma": "が",
+          "reading": "が",
+          "role": "veznik",
+          "explanation_hr": "Ovdje znači 'ali'.",
+          "romaji": "ga",
+          "furigana": [
+            {
+              "text": "が",
+              "kind": "nastavak"
+            }
+          ]
+        },
+        {
+          "text": "、",
+          "lemma": "、",
+          "reading": "、",
+          "role": "interpunkcija",
+          "explanation_hr": "Zarez.",
+          "romaji": ",",
+          "furigana": [
+            {
+              "text": "、"
+            }
+          ]
+        },
+        {
+          "text": "切符",
+          "lemma": "切符",
+          "reading": "きっぷ",
+          "role": "subjekt",
+          "explanation_hr": "Karta (za vlak).",
+          "romaji": "kippu",
+          "furigana": [
+            {
+              "text": "切符",
+              "reading": "きっぷ"
+            }
+          ]
+        },
+        {
+          "text": "は",
+          "lemma": "は",
+          "reading": "は",
+          "role": "cestica",
+          "explanation_hr": "Označava temu: što se tiče karte.",
+          "romaji": "wa",
+          "furigana": [
+            {
+              "text": "は",
+              "kind": "cestica"
+            }
+          ]
+        },
+        {
+          "text": "高かったです",
+          "lemma": "高い",
+          "reading": "たかかったです",
+          "role": "pridjev",
+          "explanation_hr": "高い (skup) u prošlom vremenu, uljudni oblik.",
+          "romaji": "takakatta desu",
+          "furigana": [
+            {
+              "text": "高",
+              "reading": "たか"
+            },
+            {
+              "text": "かったです",
+              "kind": "nastavak"
+            }
+          ]
+        },
+        {
+          "text": "。",
+          "lemma": "。",
+          "reading": "。",
+          "role": "interpunkcija",
+          "explanation_hr": "Točka.",
+          "romaji": ".",
+          "furigana": [
+            {
+              "text": "。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ja": "昨日、バスより安かったから、ザグレブで電車に乗りました。",
+      "hr": "Jučer sam se u Zagrebu vozio vlakom jer je bio jeftiniji od autobusa.",
+      "chunks": [
+        "昨日、",
+        "バスより",
+        "安かったから、",
+        "ザグレブで",
+        "電車に",
+        "乗りました。"
+      ],
+      "chunk_info": [
+        {
+          "literal_hr": "jučer",
+          "role": "vrijeme",
+          "grammar_hr": "",
+          "formula": "",
+          "rule_hr": "",
+          "formula_hr": ""
+        },
+        {
+          "literal_hr": "od autobusa",
+          "role": "ostalo",
+          "grammar_hr": "usporedba: より",
+          "formula": "バス (basu) + より (yori)",
+          "rule_hr": "より znači 'nego, od' kad nešto uspoređujemo.",
+          "formula_hr": "Vlak je bio jeftiniji od autobusa."
+        },
+        {
+          "literal_hr": "jer je bio jeftin",
+          "role": "ostalo",
+          "grammar_hr": "razlog: ～かったから",
+          "formula": "安い (やすい, yasui) → 安かった (やすかった, yasukatta) + から (kara)",
+          "rule_hr": "Obični prošli oblik i-pridjeva + から znači 'jer'.",
+          "formula_hr": "Daje razlog: jer je vlak bio jeftiniji."
+        },
+        {
+          "literal_hr": "u Zagrebu",
+          "role": "mjesto",
+          "grammar_hr": "で: mjesto radnje",
+          "formula": "ザグレブ (zagurebu) + で (de)",
+          "rule_hr": "Čestica で označava gdje se radnja događa.",
+          "formula_hr": "Vožnja vlakom bila je u Zagrebu."
+        },
+        {
+          "literal_hr": "u vlak",
+          "role": "mjesto",
+          "grammar_hr": "に uz glagol 乗る",
+          "formula": "電車 (でんしゃ, densha) + に (ni) + 乗る (のる, noru)",
+          "rule_hr": "Uz 乗る vozilo dobiva česticu に.",
+          "formula_hr": "Ušao sam u vlak i vozio se."
+        },
+        {
+          "literal_hr": "vozio sam se",
+          "role": "glagol",
+          "grammar_hr": "",
+          "formula": "",
+          "rule_hr": "",
+          "formula_hr": ""
+        }
+      ],
+      "words": [
+        {
+          "text": "昨日",
+          "lemma": "昨日",
+          "reading": "きのう",
+          "role": "vrijeme",
+          "explanation_hr": "Jučer; stoji bez čestice.",
+          "romaji": "kinō",
+          "furigana": [
+            {
+              "text": "昨日",
+              "reading": "きのう"
+            }
+          ]
+        },
+        {
+          "text": "、",
+          "lemma": "、",
+          "reading": "、",
+          "role": "interpunkcija",
+          "explanation_hr": "Zarez.",
+          "romaji": ",",
+          "furigana": [
+            {
+              "text": "、"
+            }
+          ]
+        },
+        {
+          "text": "バス",
+          "lemma": "バス",
+          "reading": "バス",
+          "role": "imenica",
+          "explanation_hr": "Autobus.",
+          "romaji": "basu",
+          "furigana": [
+            {
+              "text": "バ"
+            },
+            {
+              "text": "ス"
+            }
+          ]
+        },
+        {
+          "text": "より",
+          "lemma": "より",
+          "reading": "より",
+          "role": "cestica",
+          "explanation_hr": "Kod usporedbe: nego, od.",
+          "romaji": "yori",
+          "furigana": [
+            {
+              "text": "より",
+              "kind": "cestica"
+            }
+          ]
+        },
+        {
+          "text": "安かった",
+          "lemma": "安い",
+          "reading": "やすかった",
+          "role": "pridjev",
+          "explanation_hr": "安い (jeftin) u običnom prošlom obliku.",
+          "romaji": "yasukatta",
+          "furigana": [
+            {
+              "text": "安",
+              "reading": "やす"
+            },
+            {
+              "text": "かった",
+              "kind": "nastavak"
+            }
+          ]
+        },
+        {
+          "text": "から",
+          "lemma": "から",
+          "reading": "から",
+          "role": "veznik",
+          "explanation_hr": "Jer; daje razlog.",
+          "romaji": "kara",
+          "furigana": [
+            {
+              "text": "から",
+              "kind": "nastavak"
+            }
+          ]
+        },
+        {
+          "text": "、",
+          "lemma": "、",
+          "reading": "、",
+          "role": "interpunkcija",
+          "explanation_hr": "Zarez.",
+          "romaji": ",",
+          "furigana": [
+            {
+              "text": "、"
+            }
+          ]
+        },
+        {
+          "text": "ザグレブ",
+          "lemma": "ザグレブ",
+          "reading": "ザグレブ",
+          "role": "mjesto",
+          "explanation_hr": "Zagreb.",
+          "romaji": "zagurebu",
+          "furigana": [
+            {
+              "text": "ザ"
+            },
+            {
+              "text": "グ"
+            },
+            {
+              "text": "レ"
+            },
+            {
+              "text": "ブ"
+            }
+          ]
+        },
+        {
+          "text": "で",
+          "lemma": "で",
+          "reading": "で",
+          "role": "cestica",
+          "explanation_hr": "Označava mjesto radnje: u Zagrebu.",
+          "romaji": "de",
+          "furigana": [
+            {
+              "text": "で",
+              "kind": "cestica"
+            }
+          ]
+        },
+        {
+          "text": "電車",
+          "lemma": "電車",
+          "reading": "でんしゃ",
+          "role": "imenica",
+          "explanation_hr": "Vlak.",
+          "romaji": "densha",
+          "furigana": [
+            {
+              "text": "電車",
+              "reading": "でんしゃ"
+            }
+          ]
+        },
+        {
+          "text": "に",
+          "lemma": "に",
+          "reading": "に",
+          "role": "cestica",
+          "explanation_hr": "Uz 乗る označava u što ulazimo.",
+          "romaji": "ni",
+          "furigana": [
+            {
+              "text": "に",
+              "kind": "cestica"
+            }
+          ]
+        },
+        {
+          "text": "乗りました",
+          "lemma": "乗る",
+          "reading": "のりました",
+          "role": "glagol",
+          "explanation_hr": "乗る (voziti se) + ました, uljudni prošli oblik.",
+          "romaji": "norimashita",
+          "furigana": [
+            {
+              "text": "乗",
+              "reading": "の"
+            },
+            {
+              "text": "りました",
+              "kind": "nastavak"
+            }
+          ]
+        },
+        {
+          "text": "。",
+          "lemma": "。",
+          "reading": "。",
+          "role": "interpunkcija",
+          "explanation_hr": "Točka.",
+          "romaji": ".",
+          "furigana": [
+            {
+              "text": "。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ja": "昔、クロアチアの電車は今より安かったです。",
+      "hr": "Nekad su hrvatski vlakovi bili jeftiniji nego sad.",
+      "chunks": [
+        "昔、",
+        "クロアチアの",
+        "電車は",
+        "今より",
+        "安かったです。"
+      ],
+      "chunk_info": [
+        {
+          "literal_hr": "nekad",
+          "role": "vrijeme",
+          "grammar_hr": "",
+          "formula": "",
+          "rule_hr": "",
+          "formula_hr": ""
+        },
+        {
+          "literal_hr": "hrvatski",
+          "role": "opis",
+          "grammar_hr": "",
+          "formula": "",
+          "rule_hr": "",
+          "formula_hr": ""
+        },
+        {
+          "literal_hr": "vlakovi",
+          "role": "subjekt",
+          "grammar_hr": "",
+          "formula": "",
+          "rule_hr": "",
+          "formula_hr": ""
+        },
+        {
+          "literal_hr": "nego sad",
+          "role": "ostalo",
+          "grammar_hr": "usporedba: AはBより～です",
+          "formula": "今 (いま, ima) + より (yori)",
+          "rule_hr": "A は B より + pridjev: A je više od B.",
+          "formula_hr": "Vlakovi su bili jeftiniji nego što su sada."
+        },
+        {
+          "literal_hr": "bili su jeftini",
+          "role": "glagol",
+          "grammar_hr": "prošlo vrijeme i-pridjeva",
+          "formula": "安い (やすい, yasui) → 安かったです (やすかったです, yasukatta desu)",
+          "rule_hr": "i-pridjev: zadnji い → かった, zatim です.",
+          "formula_hr": "Govori o prošlosti: tada su bili jeftiniji."
+        }
+      ],
+      "words": [
+        {
+          "text": "昔",
+          "lemma": "昔",
+          "reading": "むかし",
+          "role": "vrijeme",
+          "explanation_hr": "Nekad, davno; stoji bez čestice.",
+          "romaji": "mukashi",
+          "furigana": [
+            {
+              "text": "昔",
+              "reading": "むかし"
+            }
+          ]
+        },
+        {
+          "text": "、",
+          "lemma": "、",
+          "reading": "、",
+          "role": "interpunkcija",
+          "explanation_hr": "Zarez.",
+          "romaji": ",",
+          "furigana": [
+            {
+              "text": "、"
+            }
+          ]
+        },
+        {
+          "text": "クロアチア",
+          "lemma": "クロアチア",
+          "reading": "クロアチア",
+          "role": "imenica",
+          "explanation_hr": "Hrvatska.",
+          "romaji": "kuroachia",
+          "furigana": [
+            {
+              "text": "ク"
+            },
+            {
+              "text": "ロ"
+            },
+            {
+              "text": "ア"
+            },
+            {
+              "text": "チ"
+            },
+            {
+              "text": "ア"
+            }
+          ]
+        },
+        {
+          "text": "の",
+          "lemma": "の",
+          "reading": "の",
+          "role": "cestica",
+          "explanation_hr": "Povezuje imenice: hrvatski (vlakovi).",
+          "romaji": "no",
+          "furigana": [
+            {
+              "text": "の",
+              "kind": "cestica"
+            }
+          ]
+        },
+        {
+          "text": "電車",
+          "lemma": "電車",
+          "reading": "でんしゃ",
+          "role": "subjekt",
+          "explanation_hr": "Vlak, vlakovi.",
+          "romaji": "densha",
+          "furigana": [
+            {
+              "text": "電車",
+              "reading": "でんしゃ"
+            }
+          ]
+        },
+        {
+          "text": "は",
+          "lemma": "は",
+          "reading": "は",
+          "role": "cestica",
+          "explanation_hr": "Označava temu: hrvatski vlakovi.",
+          "romaji": "wa",
+          "furigana": [
+            {
+              "text": "は",
+              "kind": "cestica"
+            }
+          ]
+        },
+        {
+          "text": "今",
+          "lemma": "今",
+          "reading": "いま",
+          "role": "vrijeme",
+          "explanation_hr": "Sada.",
+          "romaji": "ima",
+          "furigana": [
+            {
+              "text": "今",
+              "reading": "いま"
+            }
+          ]
+        },
+        {
+          "text": "より",
+          "lemma": "より",
+          "reading": "より",
+          "role": "cestica",
+          "explanation_hr": "Kod usporedbe: nego.",
+          "romaji": "yori",
+          "furigana": [
+            {
+              "text": "より",
+              "kind": "cestica"
+            }
+          ]
+        },
+        {
+          "text": "安かったです",
+          "lemma": "安い",
+          "reading": "やすかったです",
+          "role": "pridjev",
+          "explanation_hr": "安い (jeftin) u prošlom vremenu, uljudni oblik.",
+          "romaji": "yasukatta desu",
+          "furigana": [
+            {
+              "text": "安",
+              "reading": "やす"
+            },
+            {
+              "text": "かったです",
+              "kind": "nastavak"
+            }
+          ]
+        },
+        {
+          "text": "。",
+          "lemma": "。",
+          "reading": "。",
+          "role": "interpunkcija",
+          "explanation_hr": "Točka.",
+          "romaji": ".",
+          "furigana": [
+            {
+              "text": "。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ja": "今朝、ザグレブの駅にいました。",
+      "hr": "Jutros sam bio na stanici u Zagrebu.",
+      "chunks": [
+        "今朝、",
+        "ザグレブの",
+        "駅に",
+        "いました。"
+      ],
+      "chunk_info": [
+        {
+          "literal_hr": "jutros",
+          "role": "vrijeme",
+          "grammar_hr": "",
+          "formula": "",
+          "rule_hr": "",
+          "formula_hr": ""
+        },
+        {
+          "literal_hr": "zagrebačkoj",
+          "role": "opis",
+          "grammar_hr": "",
+          "formula": "",
+          "rule_hr": "",
+          "formula_hr": ""
+        },
+        {
+          "literal_hr": "na stanici",
+          "role": "mjesto",
+          "grammar_hr": "に: mjesto postojanja",
+          "formula": "駅 (えき, eki) + に (ni) + いる (iru)",
+          "rule_hr": "Uz いる i ある mjesto dobiva česticu に, ne で.",
+          "formula_hr": "Kaže gdje sam bio: na stanici."
+        },
+        {
+          "literal_hr": "bio sam",
+          "role": "glagol",
+          "grammar_hr": "",
+          "formula": "",
+          "rule_hr": "",
+          "formula_hr": ""
+        }
+      ],
+      "words": [
+        {
+          "text": "今朝",
+          "lemma": "今朝",
+          "reading": "けさ",
+          "role": "vrijeme",
+          "explanation_hr": "Jutros; stoji bez čestice.",
+          "romaji": "kesa",
+          "furigana": [
+            {
+              "text": "今朝",
+              "reading": "けさ"
+            }
+          ]
+        },
+        {
+          "text": "、",
+          "lemma": "、",
+          "reading": "、",
+          "role": "interpunkcija",
+          "explanation_hr": "Zarez.",
+          "romaji": ",",
+          "furigana": [
+            {
+              "text": "、"
+            }
+          ]
+        },
+        {
+          "text": "ザグレブ",
+          "lemma": "ザグレブ",
+          "reading": "ザグレブ",
+          "role": "imenica",
+          "explanation_hr": "Zagreb.",
+          "romaji": "zagurebu",
+          "furigana": [
+            {
+              "text": "ザ"
+            },
+            {
+              "text": "グ"
+            },
+            {
+              "text": "レ"
+            },
+            {
+              "text": "ブ"
+            }
+          ]
+        },
+        {
+          "text": "の",
+          "lemma": "の",
+          "reading": "の",
+          "role": "cestica",
+          "explanation_hr": "Povezuje imenice: zagrebačka (stanica).",
+          "romaji": "no",
+          "furigana": [
+            {
+              "text": "の",
+              "kind": "cestica"
+            }
+          ]
+        },
+        {
+          "text": "駅",
+          "lemma": "駅",
+          "reading": "えき",
+          "role": "mjesto",
+          "explanation_hr": "Stanica (željeznička).",
+          "romaji": "eki",
+          "furigana": [
+            {
+              "text": "駅",
+              "reading": "えき"
+            }
+          ]
+        },
+        {
+          "text": "に",
+          "lemma": "に",
+          "reading": "に",
+          "role": "cestica",
+          "explanation_hr": "Označava mjesto gdje netko jest.",
+          "romaji": "ni",
+          "furigana": [
+            {
+              "text": "に",
+              "kind": "cestica"
+            }
+          ]
+        },
+        {
+          "text": "いました",
+          "lemma": "いる",
+          "reading": "いました",
+          "role": "glagol",
+          "explanation_hr": "いる (biti, nalaziti se) + ました, uljudni prošli oblik.",
+          "romaji": "imashita",
+          "furigana": [
+            {
+              "text": "い"
+            },
+            {
+              "text": "ました",
+              "kind": "nastavak"
+            }
+          ]
+        },
+        {
+          "text": "。",
+          "lemma": "。",
+          "reading": "。",
+          "role": "interpunkcija",
+          "explanation_hr": "Točka.",
+          "romaji": ".",
+          "furigana": [
+            {
+              "text": "。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ja": "日本の電車とクロアチアの電車と、どちらがいいですか。",
+      "hr": "Japanski i hrvatski vlakovi – koji su bolji?",
+      "chunks": [
+        "日本の",
+        "電車と",
+        "クロアチアの",
+        "電車と、",
+        "どちらが",
+        "いいですか。"
+      ],
+      "chunk_info": [
+        {
+          "literal_hr": "japanski",
+          "role": "opis",
+          "grammar_hr": "",
+          "formula": "",
+          "rule_hr": "",
+          "formula_hr": ""
+        },
+        {
+          "literal_hr": "vlakovi i",
+          "role": "ostalo",
+          "grammar_hr": "",
+          "formula": "",
+          "rule_hr": "",
+          "formula_hr": ""
+        },
+        {
+          "literal_hr": "hrvatski",
+          "role": "opis",
+          "grammar_hr": "",
+          "formula": "",
+          "rule_hr": "",
+          "formula_hr": ""
+        },
+        {
+          "literal_hr": "vlakovi",
+          "role": "ostalo",
+          "grammar_hr": "",
+          "formula": "",
+          "rule_hr": "",
+          "formula_hr": ""
+        },
+        {
+          "literal_hr": "koji (od dva)",
+          "role": "subjekt",
+          "grammar_hr": "pitanje: AとBと、どちらが～ですか",
+          "formula": "A と (to) B と (to)、どちらが (dochira ga) + いいですか (ii desu ka)",
+          "rule_hr": "Dvije stvari nabrojimo s と … と, pa pitamo どちらが (koji od dva).",
+          "formula_hr": "Pitam koji je od dva vlaka bolji."
+        },
+        {
+          "literal_hr": "su bolji?",
+          "role": "glagol",
+          "grammar_hr": "",
+          "formula": "",
+          "rule_hr": "",
+          "formula_hr": ""
+        }
+      ],
+      "words": [
+        {
+          "text": "日本",
+          "lemma": "日本",
+          "reading": "にほん",
+          "role": "imenica",
+          "explanation_hr": "Japan.",
+          "romaji": "nihon",
+          "furigana": [
+            {
+              "text": "日本",
+              "reading": "にほん"
+            }
+          ]
+        },
+        {
+          "text": "の",
+          "lemma": "の",
+          "reading": "の",
+          "role": "cestica",
+          "explanation_hr": "Povezuje imenice: japanski (vlakovi).",
+          "romaji": "no",
+          "furigana": [
+            {
+              "text": "の",
+              "kind": "cestica"
+            }
+          ]
+        },
+        {
+          "text": "電車",
+          "lemma": "電車",
+          "reading": "でんしゃ",
+          "role": "imenica",
+          "explanation_hr": "Vlak, vlakovi.",
+          "romaji": "densha",
+          "furigana": [
+            {
+              "text": "電車",
+              "reading": "でんしゃ"
+            }
+          ]
+        },
+        {
+          "text": "と",
+          "lemma": "と",
+          "reading": "と",
+          "role": "cestica",
+          "explanation_hr": "I; nabraja stvari koje uspoređujemo.",
+          "romaji": "to",
+          "furigana": [
+            {
+              "text": "と",
+              "kind": "cestica"
+            }
+          ]
+        },
+        {
+          "text": "クロアチア",
+          "lemma": "クロアチア",
+          "reading": "クロアチア",
+          "role": "imenica",
+          "explanation_hr": "Hrvatska.",
+          "romaji": "kuroachia",
+          "furigana": [
+            {
+              "text": "ク"
+            },
+            {
+              "text": "ロ"
+            },
+            {
+              "text": "ア"
+            },
+            {
+              "text": "チ"
+            },
+            {
+              "text": "ア"
+            }
+          ]
+        },
+        {
+          "text": "の",
+          "lemma": "の",
+          "reading": "の",
+          "role": "cestica",
+          "explanation_hr": "Povezuje imenice: hrvatski (vlakovi).",
+          "romaji": "no",
+          "furigana": [
+            {
+              "text": "の",
+              "kind": "cestica"
+            }
+          ]
+        },
+        {
+          "text": "電車",
+          "lemma": "電車",
+          "reading": "でんしゃ",
+          "role": "imenica",
+          "explanation_hr": "Vlak, vlakovi.",
+          "romaji": "densha",
+          "furigana": [
+            {
+              "text": "電車",
+              "reading": "でんしゃ"
+            }
+          ]
+        },
+        {
+          "text": "と",
+          "lemma": "と",
+          "reading": "と",
+          "role": "cestica",
+          "explanation_hr": "Zatvara nabrajanje prije pitanja どちら.",
+          "romaji": "to",
+          "furigana": [
+            {
+              "text": "と",
+              "kind": "cestica"
+            }
+          ]
+        },
+        {
+          "text": "、",
+          "lemma": "、",
+          "reading": "、",
+          "role": "interpunkcija",
+          "explanation_hr": "Zarez.",
+          "romaji": ",",
+          "furigana": [
+            {
+              "text": "、"
+            }
+          ]
+        },
+        {
+          "text": "どちら",
+          "lemma": "どちら",
+          "reading": "どちら",
+          "role": "subjekt",
+          "explanation_hr": "Koji od dva.",
+          "romaji": "dochira",
+          "furigana": [
+            {
+              "text": "ど"
+            },
+            {
+              "text": "ち"
+            },
+            {
+              "text": "ら"
+            }
+          ]
+        },
+        {
+          "text": "が",
+          "lemma": "が",
+          "reading": "が",
+          "role": "cestica",
+          "explanation_hr": "Označava subjekt pitanja.",
+          "romaji": "ga",
+          "furigana": [
+            {
+              "text": "が",
+              "kind": "cestica"
+            }
+          ]
+        },
+        {
+          "text": "いいです",
+          "lemma": "いい",
+          "reading": "いいです",
+          "role": "pridjev",
+          "explanation_hr": "いい (dobar) + です; ovdje 'bolji'.",
+          "romaji": "ii desu",
+          "furigana": [
+            {
+              "text": "い"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "です",
+              "kind": "nastavak"
+            }
+          ]
+        },
+        {
+          "text": "か",
+          "lemma": "か",
+          "reading": "か",
+          "role": "cestica",
+          "explanation_hr": "Pretvara rečenicu u pitanje.",
+          "romaji": "ka",
+          "furigana": [
+            {
+              "text": "か",
+              "kind": "cestica"
+            }
+          ]
+        },
+        {
+          "text": "。",
+          "lemma": "。",
+          "reading": "。",
+          "role": "interpunkcija",
+          "explanation_hr": "Točka.",
+          "romaji": ".",
+          "furigana": [
+            {
+              "text": "。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ja": "日本の電車はクロアチアの電車より速くて新しいです。",
+      "hr": "Japanski vlakovi su brži i noviji od hrvatskih.",
+      "chunks": [
+        "日本の",
+        "電車は",
+        "クロアチアの",
+        "電車より",
+        "速くて",
+        "新しいです。"
+      ],
+      "chunk_info": [
+        {
+          "literal_hr": "japanski",
+          "role": "opis",
+          "grammar_hr": "",
+          "formula": "",
+          "rule_hr": "",
+          "formula_hr": ""
+        },
+        {
+          "literal_hr": "vlakovi",
+          "role": "subjekt",
+          "grammar_hr": "",
+          "formula": "",
+          "rule_hr": "",
+          "formula_hr": ""
+        },
+        {
+          "literal_hr": "hrvatskih",
+          "role": "opis",
+          "grammar_hr": "",
+          "formula": "",
+          "rule_hr": "",
+          "formula_hr": ""
+        },
+        {
+          "literal_hr": "od vlakova",
+          "role": "ostalo",
+          "grammar_hr": "usporedba: AはBより～です",
+          "formula": "電車 (でんしゃ, densha) + より (yori)",
+          "rule_hr": "A は B より + pridjev: A je više od B.",
+          "formula_hr": "Japanski vlakovi su brži od hrvatskih."
+        },
+        {
+          "literal_hr": "brzi i",
+          "role": "opis",
+          "grammar_hr": "te-oblik i-pridjeva",
+          "formula": "速い (はやい, hayai) → 速くて (はやくて, hayakute)",
+          "rule_hr": "i-pridjev: zadnji い → くて.",
+          "formula_hr": "Veže dva opisa: brži i noviji."
+        },
+        {
+          "literal_hr": "novi su",
+          "role": "glagol",
+          "grammar_hr": "",
+          "formula": "",
+          "rule_hr": "",
+          "formula_hr": ""
+        }
+      ],
+      "words": [
+        {
+          "text": "日本",
+          "lemma": "日本",
+          "reading": "にほん",
+          "role": "imenica",
+          "explanation_hr": "Japan.",
+          "romaji": "nihon",
+          "furigana": [
+            {
+              "text": "日本",
+              "reading": "にほん"
+            }
+          ]
+        },
+        {
+          "text": "の",
+          "lemma": "の",
+          "reading": "の",
+          "role": "cestica",
+          "explanation_hr": "Povezuje imenice: japanski (vlakovi).",
+          "romaji": "no",
+          "furigana": [
+            {
+              "text": "の",
+              "kind": "cestica"
+            }
+          ]
+        },
+        {
+          "text": "電車",
+          "lemma": "電車",
+          "reading": "でんしゃ",
+          "role": "subjekt",
+          "explanation_hr": "Vlakovi.",
+          "romaji": "densha",
+          "furigana": [
+            {
+              "text": "電車",
+              "reading": "でんしゃ"
+            }
+          ]
+        },
+        {
+          "text": "は",
+          "lemma": "は",
+          "reading": "は",
+          "role": "cestica",
+          "explanation_hr": "Označava temu: japanski vlakovi.",
+          "romaji": "wa",
+          "furigana": [
+            {
+              "text": "は",
+              "kind": "cestica"
+            }
+          ]
+        },
+        {
+          "text": "クロアチア",
+          "lemma": "クロアチア",
+          "reading": "クロアチア",
+          "role": "imenica",
+          "explanation_hr": "Hrvatska.",
+          "romaji": "kuroachia",
+          "furigana": [
+            {
+              "text": "ク"
+            },
+            {
+              "text": "ロ"
+            },
+            {
+              "text": "ア"
+            },
+            {
+              "text": "チ"
+            },
+            {
+              "text": "ア"
+            }
+          ]
+        },
+        {
+          "text": "の",
+          "lemma": "の",
+          "reading": "の",
+          "role": "cestica",
+          "explanation_hr": "Povezuje imenice: hrvatski (vlakovi).",
+          "romaji": "no",
+          "furigana": [
+            {
+              "text": "の",
+              "kind": "cestica"
+            }
+          ]
+        },
+        {
+          "text": "電車",
+          "lemma": "電車",
+          "reading": "でんしゃ",
+          "role": "imenica",
+          "explanation_hr": "Vlakovi.",
+          "romaji": "densha",
+          "furigana": [
+            {
+              "text": "電車",
+              "reading": "でんしゃ"
+            }
+          ]
+        },
+        {
+          "text": "より",
+          "lemma": "より",
+          "reading": "より",
+          "role": "cestica",
+          "explanation_hr": "Kod usporedbe: od, nego.",
+          "romaji": "yori",
+          "furigana": [
+            {
+              "text": "より",
+              "kind": "cestica"
+            }
+          ]
+        },
+        {
+          "text": "速くて",
+          "lemma": "速い",
+          "reading": "はやくて",
+          "role": "pridjev",
+          "explanation_hr": "速い (brz) u te-obliku: brz i...",
+          "romaji": "hayakute",
+          "furigana": [
+            {
+              "text": "速",
+              "reading": "はや"
+            },
+            {
+              "text": "くて",
+              "kind": "nastavak"
+            }
+          ]
+        },
+        {
+          "text": "新しいです",
+          "lemma": "新しい",
+          "reading": "あたらしいです",
+          "role": "pridjev",
+          "explanation_hr": "新しい (nov) + です, uljudni oblik.",
+          "romaji": "atarashii desu",
+          "furigana": [
+            {
+              "text": "新",
+              "reading": "あたら"
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "です",
+              "kind": "nastavak"
+            }
+          ]
+        },
+        {
+          "text": "。",
+          "lemma": "。",
+          "reading": "。",
+          "role": "interpunkcija",
+          "explanation_hr": "Točka.",
+          "romaji": ".",
+          "furigana": [
+            {
+              "text": "。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ja": "でも、私は安いクロアチアの電車のほうが好きです。",
+      "hr": "Ali meni su draži jeftini hrvatski vlakovi.",
+      "chunks": [
+        "でも、",
+        "私は",
+        "安い",
+        "クロアチアの",
+        "電車のほうが",
+        "好きです。"
+      ],
+      "chunk_info": [
+        {
+          "literal_hr": "ali",
+          "role": "ostalo",
+          "grammar_hr": "",
+          "formula": "",
+          "rule_hr": "",
+          "formula_hr": ""
+        },
+        {
+          "literal_hr": "ja",
+          "role": "subjekt",
+          "grammar_hr": "",
+          "formula": "",
+          "rule_hr": "",
+          "formula_hr": ""
+        },
+        {
+          "literal_hr": "jeftine",
+          "role": "opis",
+          "grammar_hr": "pridjev opisuje imenicu",
+          "formula": "安い (やすい, yasui) + imenica",
+          "rule_hr": "i-pridjev stoji ispred imenice bez promjene.",
+          "formula_hr": "Opisuje hrvatske vlakove: jeftini su."
+        },
+        {
+          "literal_hr": "hrvatske",
+          "role": "opis",
+          "grammar_hr": "",
+          "formula": "",
+          "rule_hr": "",
+          "formula_hr": ""
+        },
+        {
+          "literal_hr": "vlakove više",
+          "role": "subjekt",
+          "grammar_hr": "usporedba: Bのほうが～です",
+          "formula": "電車 (でんしゃ, densha) + のほうが (no hō ga)",
+          "rule_hr": "B のほうが + pridjev: B je više (od onog drugog).",
+          "formula_hr": "Od dvije vrste vlakova, više volim hrvatske."
+        },
+        {
+          "literal_hr": "volim",
+          "role": "glagol",
+          "grammar_hr": "",
+          "formula": "",
+          "rule_hr": "",
+          "formula_hr": ""
+        }
+      ],
+      "words": [
+        {
+          "text": "でも",
+          "lemma": "でも",
+          "reading": "でも",
+          "role": "veznik",
+          "explanation_hr": "Ali, ipak.",
+          "romaji": "demo",
+          "furigana": [
+            {
+              "text": "で"
+            },
+            {
+              "text": "も"
+            }
+          ]
+        },
+        {
+          "text": "、",
+          "lemma": "、",
+          "reading": "、",
+          "role": "interpunkcija",
+          "explanation_hr": "Zarez.",
+          "romaji": ",",
+          "furigana": [
+            {
+              "text": "、"
+            }
+          ]
+        },
+        {
+          "text": "私",
+          "lemma": "私",
+          "reading": "わたし",
+          "role": "subjekt",
+          "explanation_hr": "Ja.",
+          "romaji": "watashi",
+          "furigana": [
+            {
+              "text": "私",
+              "reading": "わたし"
+            }
+          ]
+        },
+        {
+          "text": "は",
+          "lemma": "は",
+          "reading": "は",
+          "role": "cestica",
+          "explanation_hr": "Označava temu: što se mene tiče.",
+          "romaji": "wa",
+          "furigana": [
+            {
+              "text": "は",
+              "kind": "cestica"
+            }
+          ]
+        },
+        {
+          "text": "安い",
+          "lemma": "安い",
+          "reading": "やすい",
+          "role": "pridjev",
+          "explanation_hr": "Jeftin; opisuje vlakove.",
+          "romaji": "yasui",
+          "furigana": [
+            {
+              "text": "安",
+              "reading": "やす"
+            },
+            {
+              "text": "い"
+            }
+          ]
+        },
+        {
+          "text": "クロアチア",
+          "lemma": "クロアチア",
+          "reading": "クロアチア",
+          "role": "imenica",
+          "explanation_hr": "Hrvatska.",
+          "romaji": "kuroachia",
+          "furigana": [
+            {
+              "text": "ク"
+            },
+            {
+              "text": "ロ"
+            },
+            {
+              "text": "ア"
+            },
+            {
+              "text": "チ"
+            },
+            {
+              "text": "ア"
+            }
+          ]
+        },
+        {
+          "text": "の",
+          "lemma": "の",
+          "reading": "の",
+          "role": "cestica",
+          "explanation_hr": "Povezuje imenice: hrvatski (vlakovi).",
+          "romaji": "no",
+          "furigana": [
+            {
+              "text": "の",
+              "kind": "cestica"
+            }
+          ]
+        },
+        {
+          "text": "電車",
+          "lemma": "電車",
+          "reading": "でんしゃ",
+          "role": "imenica",
+          "explanation_hr": "Vlakovi.",
+          "romaji": "densha",
+          "furigana": [
+            {
+              "text": "電車",
+              "reading": "でんしゃ"
+            }
+          ]
+        },
+        {
+          "text": "の",
+          "lemma": "の",
+          "reading": "の",
+          "role": "cestica",
+          "explanation_hr": "Povezuje 電車 s ほう.",
+          "romaji": "no",
+          "furigana": [
+            {
+              "text": "の",
+              "kind": "cestica"
+            }
+          ]
+        },
+        {
+          "text": "ほう",
+          "lemma": "ほう",
+          "reading": "ほう",
+          "role": "imenica",
+          "explanation_hr": "Strana; のほうが znači 'više, radije (ovo)'.",
+          "romaji": "hō",
+          "furigana": [
+            {
+              "text": "ほ"
+            },
+            {
+              "text": "う"
+            }
+          ]
+        },
+        {
+          "text": "が",
+          "lemma": "が",
+          "reading": "が",
+          "role": "cestica",
+          "explanation_hr": "Označava ono što mi se sviđa.",
+          "romaji": "ga",
+          "furigana": [
+            {
+              "text": "が",
+              "kind": "cestica"
+            }
+          ]
+        },
+        {
+          "text": "好きです",
+          "lemma": "好き",
+          "reading": "すきです",
+          "role": "pridjev",
+          "explanation_hr": "好き (drag, voljeti) + です, uljudni oblik.",
+          "romaji": "suki desu",
+          "furigana": [
+            {
+              "text": "好",
+              "reading": "す"
+            },
+            {
+              "text": "き"
+            },
+            {
+              "text": "です",
+              "kind": "kopula"
+            }
+          ]
+        },
+        {
+          "text": "。",
+          "lemma": "。",
+          "reading": "。",
+          "role": "interpunkcija",
+          "explanation_hr": "Točka.",
+          "romaji": ".",
+          "furigana": [
+            {
+              "text": "。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
