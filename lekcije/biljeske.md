@@ -54,7 +54,8 @@ Korisniku je zabavnije učiti razgovorom nego kroz aplikaciju.
 - Aplikacija ostaje za: shadowing (brzine, petlja), FSRS ponavljanje riječi, konjugator, stranicu Pisanje.
 
 ## Što korisniku najviše odgovara (rekao 2. 12. 2026.)
-- **Kvizovi** u chatu: sviđaju mu se, koristiti ih redovito.
+- **Kvizovi** u chatu: sviđaju mu se, koristiti ih redovito. Kvizovi su UVIJEK u chatu, ne u aplikaciji.
+- **Kviz s upisivanjem (2. 12.):** želi i kvizove u kojima sam upisuje odgovor. Format: interaktivni widget u chatu, jedno pitanje po zaslonu (uputa, japanska rečenica s ＿＿, hrvatski prijevod), polje za odgovor, "Provjeri" → točno/netočno + kratko objašnjenje s kvakom, na kraju rezultat, popis promašaja i gumb "Pošalji rezultat Claudeu" (sendPrompt), pa nema screenshotova. Prihvaćati kanu, kanji i romaji; ignorirati razmake i interpunkciju. ~10 pitanja, uglavnom ono što je 📌 na redu + nova točka. Kombinirati s običnim kvizom s izborom.
 - **Format zadatka:** prvo riječi (s čitanjem) i kratko objašnjenje gramatike, zatim **3 rečenice za prijevod**. Taj format mu se sviđa, držati ga se.
 - Flashcards (kartice za učenje u kvizu) još nije pravo probao; može ih se ponuditi, ali nisu glavni format.
 - **Zvuk (dogovor 2. 12.):** NE slati mp3 datoteke (ni riječi ni rečenice) i ne raditi automatiku za izgovor. Korisnik koristi **Google Translate**. Uz japanske rečenice koje Claude napiše (primjeri, ispravci, točni odgovori; ne uz korisnikove neispravljene rečenice) dodaj link 🔊: `https://translate.google.com/?sl=ja&tl=hr&op=translate&text=<rečenica, URL-kodirana>`. Na računalu može i Edge → desni klik → „Read aloud selection” (glas Nanami).
